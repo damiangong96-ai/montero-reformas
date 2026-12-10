@@ -65,7 +65,7 @@ p.lead{color:var(--text-2);font-size:1.06rem;max-width:38ch}
 /* nav */
 .nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;padding:6px 8px 6px 18px;border-radius:100px;background:rgba(16,14,11,.55);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);border:1px solid rgba(255,255,255,.09);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 10px 40px -16px rgba(0,0,0,.8);transition:background-color 300ms ease}
 .nav.scrolled{background:rgba(16,14,11,.82)}
-.nav .logo{height:46px}
+.nav .logo{height:50px}
 .nav ul{display:flex;gap:2px;list-style:none}
 .nav ul a{display:block;padding:8px 14px;border-radius:100px;font-size:.9rem;color:var(--text-2);transition:color 200ms ease,background-color 200ms ease}
 .nav ul a:hover{color:var(--text);background:rgba(255,255,255,.06)}
@@ -574,7 +574,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 
 <main id="inicio">
 <section class="hero">
-  <div class="bg"><img src="https://images.unsplash.com/photo-1616756405607-590773a1fbf4?auto=format&fit=crop&w=2200&q=80" alt="Vivienda moderna iluminada al anochecer" fetchpriority="high"></div>
+  <div class="bg"><img src="https://images.unsplash.com/photo-1748063578185-3d68121b11ff?auto=format&fit=crop&w=2200&q=80" alt="Vivienda moderna iluminada al anochecer" fetchpriority="high"></div>
   <div class="inner">
     <div>
       <span class="tag mono rv">Construcción y reformas en Sevilla</span>
@@ -748,7 +748,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 
 <section class="sec" id="nosotros" style="padding-top:20px">
   <div class="wrap about">
-    <div class="ph clip"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" alt="Dos profesionales trabajando en una obra" loading="lazy">
+    <div class="ph clip"><img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=1000&q=80" alt="Dos profesionales trabajando en una obra" loading="lazy">
       <div class="badge"><b class="g">+20</b><span>años de oficio<br>en la construcción</span></div>
     </div>
     <div class="txt">
@@ -901,7 +901,7 @@ const ico = n => `<svg><use href="#i-${n}"/></svg>`;
 const pad = n => String(n).padStart(2,'0');
 
 const SERV = [
-  {t:'Construcción', short:'Construcción', ic:'s-const', s:'Albañilería, estructuras y ampliaciones con equipo propio y oficio de verdad.', img:'1587582423116-ec07293f0395', tipo:'Construcción',
+  {t:'Construcción', short:'Construcción', ic:'s-const', s:'Albañilería, estructuras y ampliaciones con equipo propio y oficio de verdad.', img:'1504307651254-35680f356dfd', tipo:'Construcción',
    d:'Hacemos todo tipo de trabajos de construcción: albañilería, tabiquería, ampliaciones y estructuras. Planificamos cada fase y te mantenemos informado de principio a fin.',
    l:['Albañilería y tabiquería','Ampliaciones y cerramientos','Estructuras y forjados','Suelos y alicatados','Retirada de escombros incluida']},
   {t:'Reformas integrales', short:'Reformas', ic:'s-reform', s:'Viviendas completas, de la distribución a los acabados, con un solo interlocutor.', img:'1554995207-c18c203602cb', tipo:'Reforma integral',
