@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montero · Reformas en Lora del Río y Sevilla | Decoración &amp; Montaje</title>
+<meta name="description" content="Reformas integrales, cocinas, baños, locales y pintura en Lora del Río, Sevilla capital y provincia. Más de 20 años de oficio. Visita y presupuesto cerrado sin compromiso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F2EE; --surface:#FFFFFF; --soft:#ECEAE4;
+  --ink:#15223F; --ink-2:#4A5468; --ink-3:#7C8394;
+  --navy:#15223F; --navy-2:#0F1930;
+  --amber:#FBA313; --amber-2:#FFB938;
+  --line:rgba(21,34,63,.12);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --ease-io:cubic-bezier(.77,0,.175,1);
+  --ease-drawer:cubic-bezier(.32,.72,0,1);
+  --r-xl:28px; --r-lg:20px; --r-md:14px;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Geist",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:1rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.04}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
+p.lead{color:var(--ink-2);font-size:1.06rem;max-width:36ch}
+section{position:relative}
+.sec{padding:120px 0}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:8px}
+
+/* ---------- Tag pill ---------- */
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:100px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.tag.glass{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(12px)}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:6px 18px 6px 6px;border-radius:100px;font-weight:500;font-size:.95rem;white-space:nowrap;transition:transform 160ms var(--ease-out),background-color 200ms ease,box-shadow 200ms ease}
+.btn:active{transform:scale(.97)}
+.btn .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform 300ms var(--ease-out)}
+.btn .ic svg{width:16px;height:16px}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark .ic{background:var(--amber);color:var(--navy)}
+.btn-light{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;backdrop-filter:blur(14px)}
+.btn-light .ic{background:#fff;color:var(--navy)}
+.btn-outline{background:var(--surface);border:1px solid var(--line)}
+.btn-outline .ic{background:var(--navy);color:var(--amber)}
+.btn-amber{background:var(--amber);color:var(--navy)}
+.btn-amber .ic{background:var(--navy);color:var(--amber)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover .ic{transform:rotate(-8deg) scale(1.06)}
+  .btn-dark:hover{box-shadow:0 10px 30px -10px rgba(21,34,63,.6)}
+}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 16px;border-radius:100px;background:rgba(255,255,255,.62);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.55);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 8px 30px -16px rgba(21,34,63,.35);transition:background-color 300ms ease,box-shadow 300ms ease}
+.nav.scrolled{background:rgba(255,255,255,.82)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:30px;height:27px;flex:none}
+.brand .wm{font-family:"Archivo",sans-serif;font-stretch:125%;font-weight:800;font-size:1.08rem;letter-spacing:.01em;line-height:1}
+.brand .wm small{display:block;font-family:"Geist",sans-serif;font-weight:600;font-size:.5rem;letter-spacing:.32em;margin-top:3px;font-stretch:100%}
+.nav ul{display:flex;gap:4px;list-style:none}
+.nav ul a{display:block;padding:8px 14px;border-radius:100px;font-size:.9rem;color:var(--ink-2);transition:color 200ms ease,background-color 200ms ease}
+.nav ul a:hover{color:var(--ink);background:rgba(21,34,63,.06)}
+.nav ul a.on{color:var(--ink)}
+.nav .btn{padding-right:16px}
+.burger{display:none;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;place-items:center}
+.burger span{display:block;width:16px;height:1.5px;background:currentColor;position:relative;transition:transform 250ms var(--ease-out)}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:16px;height:1.5px;background:currentColor;transition:transform 250ms var(--ease-out)}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.nav.open .burger span{background:transparent}
+.nav.open .burger span::before{transform:translateY(5px) rotate(45deg)}
+.nav.open .burger span::after{transform:translateY(-5px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:45;background:rgba(243,242,238,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);display:flex;flex-direction:column;justify-content:center;padding:0 32px;gap:6px;opacity:0;pointer-events:none;transition:opacity 250ms ease}
+.mmenu a{font-size:2.2rem;letter-spacing:-.03em;font-weight:500;opacity:0;transform:translateY(12px);transition:opacity 300ms ease,transform 400ms var(--ease-out)}
+.mmenu.open{opacity:1;pointer-events:auto}
+.mmenu.open a{opacity:1;transform:none}
+.mmenu .btn{margin-top:24px;align-self:flex-start}
+
+/* ---------- Hero ---------- */
+.hero{margin:12px;border-radius:var(--r-xl);overflow:hidden;min-height:min(820px,100svh);position:relative;color:#fff;display:flex;align-items:flex-end}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:heroZoom 2.2s var(--ease-out) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(13,22,42,.92) 0%,rgba(13,22,42,.72) 38%,rgba(13,22,42,.25) 70%,rgba(13,22,42,.1) 100%),linear-gradient(0deg,rgba(13,22,42,.55),transparent 40%)}
+.hero .inner{position:relative;width:100%;max-width:var(--wrap);margin:0 auto;padding:150px 24px 64px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5rem);margin:22px 0 22px;max-width:12ch}
+.hero h1 .hl{color:var(--amber)}
+.hero p{color:rgba(255,255,255,.78);max-width:44ch;font-size:1.08rem}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 28px}
+.checks{display:flex;gap:22px;flex-wrap:wrap;font-size:.88rem;color:rgba(255,255,255,.8)}
+.checks span{display:flex;align-items:center;gap:8px}
+.checks svg{width:16px;height:16px;color:var(--amber)}
+.hcard{justify-self:end;width:100%;max-width:310px;padding:10px;border-radius:var(--r-lg);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(20px) saturate(160%);-webkit-backdrop-filter:blur(20px) saturate(160%);box-shadow:0 1px 0 rgba(255,255,255,.25) inset}
+.hcard img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.hcard .t{padding:12px 6px 6px}
+.hcard h4{font-weight:500;font-size:1rem;display:flex;align-items:center;gap:8px}
+.hcard h4::before{content:"";width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.2);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(74,222,128,0)}}
+.hcard p{font-size:.85rem;margin-top:6px;color:rgba(255,255,255,.72)}
+.hcard a.tel{display:inline-block;margin-top:10px;font-weight:600;color:var(--amber)}
+
+/* ---------- Marquee ---------- */
+.trust{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center;padding:44px 0}
+.trust>*{min-width:0}
+.trust p{font-size:.88rem;color:var(--ink-2);margin-top:8px}
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mtrack{display:flex;gap:44px;width:max-content;animation:marq 38s linear infinite}
+.marquee:hover .mtrack{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.mitem{display:flex;align-items:center;gap:10px;font-weight:500;font-size:1.05rem;color:var(--ink-2);white-space:nowrap}
+.mitem svg{width:20px;height:20px;color:var(--amber)}
+
+/* ---------- Stats ---------- */
+.stats-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin:18px 0 64px}
+.stats-head p{justify-self:end}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{border-top:1px solid var(--line);padding-top:22px}
+.stat b{display:block;font-weight:500;font-size:clamp(2.4rem,4.6vw,3.8rem);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stat b em{font-style:normal;color:var(--amber)}
+.stat>span{display:block;margin-top:12px;font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- Difference ---------- */
+.frame{margin:0 12px;border:1px solid var(--line);border-radius:var(--r-xl);padding:80px 0;background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0))}
+.diff{background:var(--surface);border-radius:var(--r-xl);padding:56px 48px 48px;box-shadow:0 30px 80px -40px rgba(21,34,63,.25);max-width:1120px;margin:0 auto}
+.diff .head{text-align:center;max-width:640px;margin:0 auto 48px}
+.diff .head h2{margin:18px 0 18px}
+.diff .head p{color:var(--ink-2);margin:0 auto;max-width:52ch}
+.diff .grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.diff .ph{grid-row:span 2;border-radius:var(--r-lg);overflow:hidden;position:relative;min-height:420px}
+.diff .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.diff .ph .cap{position:absolute;left:14px;right:14px;bottom:14px;padding:14px 16px;border-radius:14px;background:rgba(21,34,63,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;font-size:.88rem;border:1px solid rgba(255,255,255,.15)}
+.diff .ph .cap b{display:block;font-weight:500;font-size:1rem;margin-bottom:2px}
+.fcard{background:var(--soft);border-radius:var(--r-lg);padding:22px;transition:transform 300ms var(--ease-out),background-color 300ms ease}
+.fcard .fi{width:40px;height:40px;border-radius:50%;background:var(--surface);display:grid;place-items:center;margin-bottom:34px}
+.fcard .fi svg{width:18px;height:18px}
+.fcard h3{margin-bottom:8px}
+.fcard p{font-size:.9rem;color:var(--ink-2)}
+@media (hover:hover) and (pointer:fine){.fcard:hover{transform:translateY(-3px);background:#E6E3DB}}
+
+/* ---------- Services ---------- */
+.shead{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-bottom:44px}
+.shead .r{max-width:330px}
+.shead .r p{color:var(--ink-2);margin-bottom:18px}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.scard{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;background:var(--navy);color:#fff;text-align:left;isolation:isolate;transition:transform 220ms var(--ease-out)}
+.scard:active{transform:scale(.985)}
+.scard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 900ms var(--ease-out)}
+.scard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,22,42,.15) 30%,rgba(13,22,42,.85))}
+.scard .num{position:absolute;top:14px;left:14px;padding:5px 9px;border-radius:100px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background-color 250ms ease,color 250ms ease}
+.scard .arrow{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;opacity:0;transform:scale(.85) rotate(-45deg);transition:opacity 250ms ease,transform 350ms var(--ease-out)}
+.scard .arrow svg{width:16px;height:16px}
+.scard .info{position:absolute;left:12px;right:12px;bottom:12px;padding:18px 18px 16px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.scard .info h3{margin-bottom:6px}
+.scard .info p{font-size:.86rem;color:rgba(255,255,255,.75)}
+.scard .info .more{display:inline-flex;gap:6px;align-items:center;margin-top:10px;font-size:.82rem;font-weight:500;color:var(--amber)}
+@media (hover:hover) and (pointer:fine){
+  .scard:hover img{transform:scale(1.06)}
+  .scard:hover .num{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+  .scard:hover .arrow{opacity:1;transform:none}
+}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;align-items:center}
+.chips .lbl{margin-right:6px;color:var(--ink-3)}
+.chip{padding:8px 14px;border-radius:100px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
+
+/* ---------- Drawer (service sheet) ---------- */
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(10,16,32,.45);opacity:0;pointer-events:none;transition:opacity 300ms ease}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:90;top:12px;right:12px;bottom:12px;width:min(560px,calc(100% - 24px));background:var(--surface);border-radius:var(--r-xl);overflow:hidden;display:flex;flex-direction:column;transform:translateX(calc(100% + 24px));transition:transform 500ms var(--ease-drawer);box-shadow:0 40px 100px -30px rgba(10,16,32,.6)}
+.sheet.on{transform:none}
+.sheet .sh-img{position:relative;height:42%;min-height:220px;flex:none}
+.sheet .sh-img img{width:100%;height:100%;object-fit:cover;transition:opacity 250ms ease,filter 250ms ease}
+.sheet .sh-img .num{position:absolute;left:18px;bottom:18px;padding:6px 10px;border-radius:100px;background:var(--amber);color:var(--navy)}
+.sheet .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);display:grid;place-items:center;transition:transform 160ms var(--ease-out)}
+.sheet .x:active{transform:scale(.92)}
+.sheet .x svg{width:16px;height:16px}
+.sheet .grab{display:none}
+.sheet .sh-body{padding:28px 30px;overflow:auto;flex:1;transition:opacity 200ms ease,filter 200ms ease}
+.sheet.swap .sh-body,.sheet.swap .sh-img img{opacity:.2;filter:blur(4px)}
+.sheet h3{font-size:1.8rem;letter-spacing:-.03em;margin-bottom:12px}
+.sheet .sh-body>p{color:var(--ink-2);margin-bottom:20px}
+.sheet ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+.sheet li{display:flex;gap:10px;font-size:.95rem}
+.sheet li svg{width:18px;height:18px;flex:none;color:var(--amber);margin-top:2px}
+.sheet .sh-foot{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:16px 22px;border-top:1px solid var(--line);flex:none}
+.sheet .pager{display:flex;gap:6px}
+.sheet .pager button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform 160ms var(--ease-out),background-color 200ms ease}
+.sheet .pager button:active{transform:scale(.92)}
+.sheet .pager button:hover{background:var(--soft)}
+.sheet .pager svg{width:16px;height:16px}
+
+/* ---------- Featured project (before/after) ---------- */
+.proj{background:var(--soft);border-radius:var(--r-xl);padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ba{position:relative;border-radius:18px;overflow:hidden;min-height:520px;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after{clip-path:inset(0 50% 0 0)}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.3)}
+.ba .knob{position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;box-shadow:0 8px 24px -6px rgba(0,0,0,.4);transition:transform 160ms var(--ease-out)}
+.ba.drag .knob{transform:scale(.92)}
+.ba .knob svg{width:22px;height:22px}
+.ba .lab{position:absolute;top:14px;padding:6px 10px;border-radius:100px;background:rgba(21,34,63,.6);color:#fff;backdrop-filter:blur(10px)}
+.ba .lab.l{left:14px}.ba .lab.r{right:14px;background:var(--amber);color:var(--navy)}
+.ba .hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);padding:6px 12px;border-radius:100px;background:rgba(255,255,255,.88);font-size:.8rem;color:var(--ink);transition:opacity 300ms ease}
+.ba.used .hint{opacity:0}
+.proj .txt{padding:30px 22px 14px;display:flex;flex-direction:column}
+.proj .txt h2{margin:18px 0 18px;font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.proj .txt>p{color:var(--ink-2)}
+.facts{margin-top:auto;background:var(--surface);border-radius:18px;padding:20px;display:grid;gap:16px}
+.facts .row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.facts .row div span{display:block;color:var(--ink-3);margin-bottom:4px}
+.facts .row div b{font-weight:500}
+.facts .bot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Dark signs ---------- */
+.dark{margin:0 12px;border-radius:var(--r-xl);background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.dark .glow{position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(251,163,19,.22),transparent 65%);top:-260px;right:-160px;pointer-events:none}
+.dark .inner{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-block:100px;align-items:start}
+.dark h2{margin:18px 0 20px}
+.dark .inner>div>p{color:rgba(255,255,255,.7);max-width:46ch}
+.dark .ph{margin-top:32px;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;position:relative}
+.dark .ph img{width:100%;height:100%;object-fit:cover;transition:opacity 300ms ease,filter 300ms ease,transform 700ms var(--ease-out)}
+.dark .ph.swap img{opacity:.3;filter:blur(6px);transform:scale(1.03)}
+.signs{display:flex;flex-direction:column;gap:10px}
+.sign{border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background-color 250ms ease,border-color 250ms ease}
+.sign.on{background:rgba(255,255,255,.1);border-color:rgba(251,163,19,.5)}
+.sign button{width:100%;display:flex;align-items:center;gap:16px;padding:18px 20px;text-align:left}
+.sign .n{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);transition:background-color 250ms ease,color 250ms ease,border-color 250ms ease}
+.sign.on .n{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+.sign h3{flex:1;font-size:1.12rem}
+.sign .pl{width:18px;height:18px;position:relative;flex:none;opacity:.7}
+.sign .pl::before,.sign .pl::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:currentColor;transform:translate(-50%,-50%);transition:transform 300ms var(--ease-out)}
+.sign .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.sign.on .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc{display:grid;grid-template-rows:0fr;transition:grid-template-rows 350ms var(--ease-out)}
+.acc>div{overflow:hidden}
+.on>.acc{grid-template-rows:1fr}
+.sign .acc p{padding:0 20px 20px 74px;color:rgba(255,255,255,.72);font-size:.95rem}
+.dark .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.note{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:.85rem;color:rgba(255,255,255,.6)}
+.note svg{width:16px;height:16px;color:var(--amber);flex:none}
+
+/* ---------- Process (interactive stepper) ---------- */
+.phead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin:18px 0 48px}
+.phead p{justify-self:end}
+.proc{display:grid;grid-template-columns:1fr 1.05fr;gap:14px;align-items:stretch}
+.steps{display:flex;flex-direction:column;gap:10px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;position:relative;transition:border-color 250ms ease,box-shadow 300ms ease}
+.step.on{border-color:transparent;box-shadow:0 20px 50px -30px rgba(21,34,63,.45)}
+.step>button{width:100%;display:flex;align-items:center;gap:16px;padding:20px 22px;text-align:left}
+.step .n{font-family:"Geist Mono",monospace;font-size:.8rem;width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--soft);transition:background-color 250ms ease,color 250ms ease}
+.step.on .n{background:var(--navy);color:var(--amber)}
+.step h3{flex:1}
+.step .chev{width:18px;height:18px;color:var(--ink-3);transition:transform 350ms var(--ease-out)}
+.step.on .chev{transform:rotate(180deg);color:var(--ink)}
+.step .acc p{padding:0 22px 22px 82px;color:var(--ink-2);font-size:.95rem}
+.step .acc ul{list-style:none;padding:0 22px 22px 82px;display:flex;flex-wrap:wrap;gap:6px;margin-top:-8px}
+.step .acc li{font-size:.78rem;padding:5px 10px;border-radius:100px;background:var(--soft)}
+.step .bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--amber);transform:scaleX(0);transform-origin:left}
+.pview{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:480px;background:var(--navy)}
+.pview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);filter:blur(6px);transition:opacity 500ms ease,transform 900ms var(--ease-out),filter 500ms ease}
+.pview img.on{opacity:1;transform:none;filter:none}
+.pview::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(13,22,42,.8))}
+.pview .big{position:absolute;left:24px;bottom:16px;z-index:2;color:#fff;font-weight:500;font-size:clamp(5rem,11vw,9rem);letter-spacing:-.06em;line-height:.85;display:flex;align-items:flex-end;gap:16px}
+.pview .big small{font-size:.95rem;letter-spacing:0;line-height:1.3;max-width:20ch;padding-bottom:14px;color:rgba(255,255,255,.8);font-weight:400}
+.pview .big .d{display:inline-block;transition:opacity 220ms ease,transform 300ms var(--ease-out),filter 220ms ease}
+.pview .big.swap .d{opacity:0;transform:translateY(16px);filter:blur(6px)}
+.pview .ctrl{position:absolute;top:16px;right:16px;z-index:2;display:flex;gap:6px}
+.pview .ctrl button{height:38px;padding:0 14px;border-radius:100px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;display:flex;align-items:center;gap:8px;font-size:.82rem;transition:transform 160ms var(--ease-out)}
+.pview .ctrl button:active{transform:scale(.95)}
+.pview .ctrl svg{width:14px;height:14px}
+
+/* Payment */
+.pay{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:center}
+.pay h3{margin:10px 0 8px}
+.pay>div>p{color:var(--ink-2);font-size:.92rem}
+.paybar{display:flex;gap:6px;height:64px}
+.pseg{border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-weight:500;transition:background-color 250ms ease,color 250ms ease,transform 160ms var(--ease-out);min-width:0}
+.pseg:active{transform:scale(.98)}
+.pseg span{font-family:"Geist Mono",monospace;font-size:.72rem;opacity:.7}
+.pseg b{font-weight:500;font-size:1.4rem;letter-spacing:-.03em}
+.pseg.on{background:var(--navy);color:#fff}
+.pseg.on b{color:var(--amber)}
+.paytxt{margin-top:12px;font-size:.92rem;color:var(--ink-2);min-height:3em;transition:opacity 200ms ease,filter 200ms ease}
+.paytxt.swap{opacity:0;filter:blur(3px)}
+.paymeta{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.paymeta .chip{font-size:.8rem;padding:5px 10px}
+
+/* ---------- About ---------- */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about .ph{border-radius:var(--r-xl);overflow:hidden;aspect-ratio:4/5;position:relative}
+.about .ph img{width:100%;height:100%;object-fit:cover}
+.about .ph .badge{position:absolute;right:16px;bottom:16px;background:rgba(255,255,255,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.about .ph .badge b{font-size:2rem;font-weight:500;letter-spacing:-.04em;line-height:1}
+.about .ph .badge span{font-size:.8rem;color:var(--ink-2);line-height:1.3}
+.about h2{margin:18px 0 22px}
+.about .txt>p{color:var(--ink-2);margin-bottom:16px;max-width:50ch}
+.about blockquote{margin:26px 0;padding:22px 24px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);font-size:1.1rem;letter-spacing:-.01em;position:relative}
+.about blockquote::before{content:"“";position:absolute;top:-6px;left:18px;font-size:3.2rem;line-height:1;color:var(--amber);font-weight:600}
+.vals{display:flex;flex-wrap:wrap;gap:8px}
+
+/* ---------- Reviews ---------- */
+.rev{display:grid;grid-template-columns:.9fr 1.1fr;gap:14px}
+.rev .l{background:var(--navy);color:#fff;border-radius:var(--r-xl);padding:40px;display:flex;flex-direction:column}
+.rev .l h2{margin:18px 0 18px}
+.rev .l p{color:rgba(255,255,255,.7)}
+.rev .l .btn{margin-top:auto;align-self:flex-start}
+.rev .r{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pcard{background:var(--surface);border-radius:var(--r-lg);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px}
+.pcard .fi{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center}
+.pcard .fi svg{width:18px;height:18px}
+.pcard p{color:var(--ink-2);font-size:.92rem}
+.pcard.wide{grid-column:span 2;background:linear-gradient(120deg,#fff,#FFF6E6);flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.stars{display:flex;gap:3px;color:var(--amber)}
+.stars svg{width:18px;height:18px}
+
+/* ---------- Areas ---------- */
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.areas h2{margin:18px 0 18px}
+.areas .l>p{color:var(--ink-2);max-width:46ch}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 28px}
+.town{display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:100px;background:var(--surface);border:1px solid var(--line);font-weight:500;transition:background-color 200ms ease,color 200ms ease,transform 160ms var(--ease-out)}
+.town:active{transform:scale(.97)}
+.town svg{width:16px;height:16px;color:var(--amber)}
+.town.on,.town:hover{background:var(--navy);color:#fff}
+.ainfo{display:flex;flex-direction:column;gap:12px}
+.aitem{display:flex;gap:16px;padding:22px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line)}
+.aitem .fi{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--amber);display:grid;place-items:center;flex:none}
+.aitem .fi svg{width:20px;height:20px}
+.aitem h3{font-size:1.08rem;margin-bottom:4px}
+.aitem p{font-size:.9rem;color:var(--ink-2)}
+.towns-msg{font-size:.9rem;color:var(--ink-2);min-height:1.5em;transition:opacity 200ms ease}
+
+/* ---------- Jobs ---------- */
+.jobs{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:30px 34px;border-radius:var(--r-xl);background:var(--amber);color:var(--navy)}
+.jobs h3{font-size:1.6rem;letter-spacing:-.03em}
+.jobs p{opacity:.8;margin-top:4px}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq h2{margin:18px 0 18px}
+.faq .l p{color:var(--ink-2);margin-bottom:24px;max-width:36ch}
+.qs{display:flex;flex-direction:column;gap:8px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:18px}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;text-align:left;font-weight:500;font-size:1.02rem}
+.q .pl{width:28px;height:28px;border-radius:50%;background:var(--soft);position:relative;flex:none;transition:background-color 250ms ease}
+.q .pl::before,.q .pl::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:currentColor;transform:translate(-50%,-50%);transition:transform 300ms var(--ease-out)}
+.q .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.q.on .pl{background:var(--amber)}
+.q.on .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.q .acc p{padding:0 22px 20px;color:var(--ink-2)}
+
+/* ---------- Contact ---------- */
+.contact{margin:0 12px;border-radius:var(--r-xl);background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.contact .glow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(251,163,19,.2),transparent 65%);bottom:-380px;left:-200px;pointer-events:none}
+.contact .inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;padding-block:96px}
+.contact h2{margin:18px 0 18px}
+.contact .l>p{color:rgba(255,255,255,.72);max-width:40ch}
+.clist{display:grid;gap:10px;margin-top:30px}
+.clist a,.clist div{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:background-color 200ms ease}
+.clist a:hover{background:rgba(255,255,255,.12)}
+.clist .fi{width:38px;height:38px;border-radius:50%;background:var(--amber);color:var(--navy);display:grid;place-items:center;flex:none}
+.clist .fi svg{width:17px;height:17px}
+.clist small{display:block;color:rgba(255,255,255,.55);font-size:.78rem}
+form.f{background:var(--surface);color:var(--ink);border-radius:var(--r-xl);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative}
+.f h3{grid-column:span 2;font-size:1.4rem;letter-spacing:-.02em}
+.f .sub{grid-column:span 2;color:var(--ink-2);font-size:.9rem;margin-top:-8px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld.full{grid-column:span 2}
+.fld label{font-size:.8rem;font-weight:500;color:var(--ink-2)}
+.fld input,.fld select,.fld textarea{font:inherit;font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid transparent;border-radius:12px;padding:12px 14px;transition:border-color 200ms ease,background-color 200ms ease,box-shadow 200ms ease;width:100%;appearance:none;-webkit-appearance:none}
+.fld select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2315223F' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.fld textarea{min-height:96px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--navy);background:#fff;box-shadow:0 0 0 4px rgba(251,163,19,.25)}
+.fld.err input,.fld.err select{border-color:#C2410C}
+.seg{display:flex;gap:6px;background:var(--bg);padding:4px;border-radius:12px}
+.seg label{position:relative;flex:1;text-align:center;padding:8px;border-radius:9px;cursor:pointer;font-size:.9rem;color:var(--ink-2);transition:background-color 200ms ease,color 200ms ease}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg input:checked+span{color:var(--ink)}
+.seg label:has(input:checked){background:#fff;color:var(--ink);box-shadow:0 2px 8px -4px rgba(21,34,63,.3)}
+.f .foot{grid-column:span 2;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:6px}
+.f .foot small{color:var(--ink-3);font-size:.78rem;max-width:34ch}
+.f .ok{position:absolute;inset:0;border-radius:var(--r-xl);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;gap:12px;opacity:0;pointer-events:none;transform:scale(.98);transition:opacity 300ms ease,transform 400ms var(--ease-out)}
+.f.sent .ok{opacity:1;pointer-events:auto;transform:none}
+.f .ok .tick{width:64px;height:64px;border-radius:50%;background:var(--amber);color:var(--navy);display:grid;place-items:center}
+.f .ok .tick svg{width:28px;height:28px}
+.f .ok h3{grid-column:auto}
+.f .ok p{color:var(--ink-2);max-width:36ch}
+
+/* ---------- Footer ---------- */
+footer{margin:12px;border-radius:var(--r-xl);background:var(--soft);padding:64px 0 28px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+.fgrid .brand svg{width:40px;height:35px}
+.fgrid .brand .wm{font-size:1.4rem}
+.fgrid h4{font-weight:500;font-size:1.25rem;letter-spacing:-.02em;margin:22px 0 10px;max-width:22ch;line-height:1.25}
+.fgrid>div>p{color:var(--ink-2);font-size:.9rem;max-width:40ch}
+.fcon{display:grid;gap:10px;margin-top:22px;font-size:.92rem}
+.fcon a{display:flex;align-items:center;gap:10px}
+.fcon .fi{width:30px;height:30px;border-radius:50%;background:var(--surface);display:grid;place-items:center}
+.fcon svg{width:14px;height:14px}
+.fcol .mono{color:var(--ink-3);display:block;margin-bottom:18px}
+.fcol a,.fcol p{display:block;font-size:.92rem;margin-bottom:12px}
+.fcol a{transition:color 200ms ease}
+.fcol a:hover{color:var(--ink-3)}
+.fbot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:56px;padding-top:24px;font-size:.82rem;color:var(--ink-2)}
+.fbot nav{display:flex;gap:20px}
+
+/* ---------- Floating WhatsApp ---------- */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform 160ms var(--ease-out);opacity:0;transform:scale(.9) translateY(10px);animation:waIn 500ms var(--ease-out) 1.2s forwards}
+@keyframes waIn{to{opacity:1;transform:none}}
+.wa:active{transform:scale(.94)}
+.wa svg{width:28px;height:28px}
+.wa .tip{position:absolute;right:70px;white-space:nowrap;background:var(--navy);color:#fff;font-size:.82rem;padding:8px 12px;border-radius:10px;opacity:0;transform:translateX(6px);transition:opacity 200ms ease,transform 250ms var(--ease-out);pointer-events:none}
+@media (hover:hover) and (pointer:fine){.wa:hover .tip{opacity:1;transform:none}}
+.callbar{display:none}
+
+/* ---------- Reveal motion ---------- */
+.w{display:inline-block;opacity:0;filter:blur(8px);transform:translateY(14px);transition:opacity 700ms var(--ease-out),filter 700ms var(--ease-out),transform 800ms var(--ease-out);transition-delay:calc(var(--i)*45ms)}
+.split.in .w{opacity:1;filter:none;transform:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 800ms var(--ease-out),transform 900ms var(--ease-out);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.clip{clip-path:inset(0 0 100% 0);transition:clip-path 1200ms var(--ease-io)}
+.clip.in{clip-path:inset(0 0 0 0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .nav ul,.nav .btn{display:none}
+  .burger{display:grid}
+  .hero .inner{grid-template-columns:1fr}
+  .hcard{justify-self:start}
+  .trust{grid-template-columns:1fr;gap:18px}
+  .stats-head,.phead{grid-template-columns:1fr}
+  .stats-head p,.phead p{justify-self:start}
+  .stats{grid-template-columns:repeat(2,1fr);row-gap:36px}
+  .diff{padding:40px 20px 20px;border-radius:var(--r-lg)}
+  .diff .grid{grid-template-columns:1fr 1fr}
+  .diff .ph{grid-column:span 2;grid-row:auto;min-height:320px}
+  .sgrid{grid-template-columns:1fr 1fr}
+  .shead{grid-template-columns:1fr}
+  .proj{grid-template-columns:1fr}
+  .ba{min-height:380px}
+  .dark .inner,.about,.areas,.faq,.contact .inner,.rev{grid-template-columns:1fr;gap:40px}
+  .proc{grid-template-columns:1fr}
+  .pview{min-height:340px;order:-1}
+  .pay{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid>div:first-child{grid-column:span 2}
+}
+@media (max-width:640px){
+  .rev>*,.about>*,.areas>*,.faq>*,.proc>*{min-width:0}
+  .btn{white-space:normal;text-align:left}
+  .sec{padding:84px 0}
+  .wrap{padding:0 18px}
+  .hero{margin:8px;min-height:auto}
+  .hero .inner{padding:120px 18px 28px}
+  .hero .ctas .btn{flex:1;justify-content:flex-start}
+  .frame{margin:0 8px;padding:24px 8px}
+  .diff .grid{grid-template-columns:1fr}
+  .diff .ph{grid-column:auto}
+  .sgrid{grid-template-columns:1fr}
+  .scard{aspect-ratio:5/5}
+  .dark,.contact{margin:0 8px}
+  .dark .inner,.contact .inner{padding-block:72px}
+  .sign .acc p{padding-left:20px}
+  .step .acc p,.step .acc ul{padding-left:22px}
+  .rev .r{grid-template-columns:1fr}
+  .pcard.wide{grid-column:auto}
+  .rev .l{padding:28px}
+  form.f{grid-template-columns:1fr;padding:22px}
+  .f h3,.f .sub,.fld.full,.f .foot{grid-column:auto}
+  .facts .row{grid-template-columns:1fr 1fr}
+  .paybar{height:auto;flex-direction:column}
+  .pseg{padding:14px 16px}
+  .fgrid{grid-template-columns:1fr}
+  .fgrid>div:first-child{grid-column:auto}
+  footer{margin:8px;padding-bottom:96px}
+  .sheet{top:auto;left:8px;right:8px;bottom:8px;width:auto;height:88svh;transform:translateY(calc(100% + 20px))}
+  .sheet .grab{display:block;position:absolute;top:8px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:5px;background:rgba(255,255,255,.85);z-index:3}
+  .wa{bottom:84px}
+  .callbar{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:55;gap:8px;padding:8px;border-radius:100px;background:rgba(255,255,255,.75);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.6);box-shadow:0 10px 30px -12px rgba(21,34,63,.4)}
+  .callbar .btn{flex:1;justify-content:center;padding:6px 14px 6px 6px}
+}
+@media (prefers-reduced-motion:reduce){
+  .w,.rv{transform:none!important;filter:none!important;transition:opacity 300ms ease}
+  .clip{clip-path:none;transition:none}
+  .hero .bg img{animation:none;transform:none}
+  .mtrack{animation:none}
+  .sheet{transition:opacity 250ms ease}
+  .pview img{transform:none;filter:none}
+  html{scroll-behavior:auto}
+}
+@media (prefers-reduced-transparency:reduce){
+  .nav,.callbar{background:#fff;backdrop-filter:none}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 194 171"><path fill="#FBA313" d="M0 60 97 0l97 60v33L97 33 0 93z"/><path fill="currentColor" d="M9 105h42v66H9zM143 105h42v66h-42zM59 105l38 30 38-30v33l-38 30-38-30z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-trowel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21 12 12M14 4l6 6-8 4-2-2z"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a2 2 0 0 0 1.4.2L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.5.2-.7.2-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.9L0 24l6.3-1.6a11.8 11.8 0 0 0 5.7 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></symbol>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="Montero, inicio">
+    <svg style="color:var(--navy)"><use href="#logo"/></svg>
+    <span class="wm">MONTERO<small>DECORACIÓN &amp; MONTAJE</small></span>
+  </a>
+  <ul>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#proceso">Cómo trabajamos</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#zonas">Zonas</a></li>
+    <li><a href="#faq">Preguntas</a></li>
+  </ul>
+  <a href="#presupuesto" class="btn btn-dark"><span class="ic"><svg><use href="#i-file"/></svg></span>Pedir presupuesto</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</header>
+<nav class="mmenu" id="mmenu" aria-label="Menú móvil">
+  <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Cómo trabajamos</a><a href="#nosotros">Nosotros</a><a href="#zonas">Zonas</a><a href="#faq">Preguntas</a>
+  <a href="#presupuesto" class="btn btn-dark"><span class="ic"><svg><use href="#i-file"/></svg></span>Pedir presupuesto</a>
+</nav>
+
+<main id="inicio">
+<!-- HERO -->
+<section class="hero">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1617228069096-4638a7ffc906?auto=format&fit=crop&w=2000&q=80" alt="Cocina reformada con isla y gran ventanal" fetchpriority="high"></div>
+  <div class="inner">
+    <div>
+      <span class="tag glass mono rv">Reformas en Lora del Río y Sevilla</span>
+      <h1 class="split">Reformas bien hechas. <span class="hl">Sin sorpresas.</span></h1>
+      <p class="rv" style="--d:300ms">Reformas integrales, cocinas, baños y locales con presupuesto cerrado y más de 20 años de oficio detrás. Te visitamos, te lo explicamos claro y cumplimos lo que firmamos.</p>
+      <div class="ctas rv" style="--d:420ms">
+        <a href="#presupuesto" class="btn btn-amber"><span class="ic"><svg><use href="#i-file"/></svg></span>Pedir presupuesto gratis</a>
+        <a href="#servicios" class="btn btn-light"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Ver servicios</a>
+      </div>
+      <div class="checks rv" style="--d:520ms">
+        <span><svg><use href="#i-check"/></svg>Visita sin compromiso</span>
+        <span><svg><use href="#i-check"/></svg>Presupuesto cerrado</span>
+        <span><svg><use href="#i-check"/></svg>Seguro de responsabilidad civil</span>
+      </div>
+    </div>
+    <aside class="hcard rv" style="--d:650ms">
+      <img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=700&q=80" alt="Profesional trabajando en una reforma interior">
+      <div class="t">
+        <h4>Te atendemos hoy</h4>
+        <p>Lunes a viernes de 8:00 a 14:00 y de 16:00 a 20:00. Llámanos o escríbenos y concertamos la visita.</p>
+        <a class="tel" href="tel:+34651996112">651 996 112</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- TRUST MARQUEE -->
+<div class="wrap trust">
+  <div class="rv"><span class="mono">Un nombre de confianza</span><p>Particulares, locales comerciales y empresas confían en nuestro trabajo en toda la provincia de Sevilla.</p></div>
+  <div class="marquee rv" style="--d:120ms" aria-hidden="true">
+    <div class="mtrack" id="mtrack">
+      <span class="mitem"><svg><use href="#i-file"/></svg>Presupuesto cerrado</span>
+      <span class="mitem"><svg><use href="#i-home"/></svg>Visita sin compromiso</span>
+      <span class="mitem"><svg><use href="#i-shield"/></svg>Seguro de responsabilidad civil</span>
+      <span class="mitem"><svg><use href="#i-truck"/></svg>Retirada de escombros</span>
+      <span class="mitem"><svg><use href="#i-check"/></svg>Garantía en los trabajos</span>
+      <span class="mitem"><svg><use href="#i-users"/></svg>Equipo propio</span>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="sec" style="padding-top:72px">
+  <div class="wrap">
+    <span class="tag mono rv">Nuestra trayectoria</span>
+    <div class="stats-head">
+      <h2 class="split">Oficio que se nota. Calidad que se queda.</h2>
+      <p class="lead rv">Cada obra la llevamos con trabajo cuidado, comunicación clara y el compromiso de dejarla como la imaginaste.</p>
+    </div>
+    <div class="stats">
+      <div class="stat rv"><b><span class="count" data-to="20">0</span><em>+</em></b><span>Años de oficio en la construcción</span></div>
+      <div class="stat rv" style="--d:80ms"><b><span class="count" data-to="100">0</span><em>%</em></b><span>Presupuestos cerrados, sin extras</span></div>
+      <div class="stat rv" style="--d:160ms"><b><span class="count" data-to="0">0</span><em> €</em></b><span>Visita y presupuesto, sin compromiso</span></div>
+      <div class="stat rv" style="--d:240ms"><b><span class="count" data-to="3">0</span></b><span>Profesionales de equipo propio en tu obra</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENCE -->
+<section class="frame" id="nosotros-dif">
+  <div class="wrap">
+    <div class="diff rv">
+      <div class="head">
+        <span class="tag mono">La diferencia Montero</span>
+        <h2 class="split">Trato cercano. Trabajo serio.</h2>
+        <p>Una reforma debería ser sencilla desde la primera llamada hasta la entrega de llaves. Te explicamos las opciones, respetamos tu casa y cumplimos los plazos acordados.</p>
+      </div>
+      <div class="grid">
+        <div class="ph clip"><img src="https://images.unsplash.com/photo-1768839725085-829e6ac7ac26?auto=format&fit=crop&w=1000&q=80" alt="Manos aplicando yeso en una pared con llana" loading="lazy"><div class="cap"><b>Hecho a mano, bien hecho</b>Trabajamos cada acabado como si fuera nuestra propia casa.</div></div>
+        <div class="fcard rv"><div class="fi"><svg><use href="#i-file"/></svg></div><h3>Presupuesto cerrado</h3><p>Mano de obra y materiales en un mismo precio. Lo que firmas es lo que pagas.</p></div>
+        <div class="fcard rv" style="--d:80ms"><div class="fi"><svg><use href="#i-home"/></svg></div><h3>Visita sin compromiso</h3><p>Vamos a ver tu obra, medimos y te asesoramos antes de darte un precio.</p></div>
+        <div class="fcard rv" style="--d:160ms"><div class="fi"><svg><use href="#i-shield"/></svg></div><h3>Seguro y garantía</h3><p>Seguro de responsabilidad civil y garantía en los trabajos según los plazos legales de la construcción.</p></div>
+        <div class="fcard rv" style="--d:240ms"><div class="fi"><svg><use href="#i-truck"/></svg></div><h3>Obra limpia</h3><p>Protegemos tu casa, recogemos cada día y nos llevamos los escombros.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <div class="shead">
+      <div><span class="tag mono rv">Qué hacemos</span><h2 class="split" style="margin-top:18px">Reformas para cada rincón.</h2></div>
+      <div class="r rv"><p>De una cocina a un local completo. Toca cualquier servicio para ver qué incluye.</p><a href="#presupuesto" class="btn btn-outline"><span class="ic"><svg><use href="#i-file"/></svg></span>Pedir presupuesto</a></div>
+    </div>
+    <div class="sgrid" id="sgrid"></div>
+    <div class="chips rv"><span class="mono lbl">También hacemos</span>
+      <span class="chip">Albañilería</span><span class="chip">Suelos y alicatados</span><span class="chip">Cambio de bañera por plato de ducha</span><span class="chip">Comunidades de vecinos</span><span class="chip">Mantenimiento y reparaciones</span><span class="chip">Subcontratas para empresas</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECT -->
+<section class="sec" id="proyectos" style="padding-top:0">
+  <div class="wrap">
+    <div class="proj rv">
+      <div class="ba" id="ba" role="slider" tabindex="0" aria-label="Comparar antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <img src="https://images.unsplash.com/photo-1618832515490-e181c4794a45?auto=format&fit=crop&w=1200&q=80" alt="Cocina durante la obra, con muebles protegidos">
+        <img class="after" id="baAfter" src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80" alt="Cocina terminada en blanco con isla">
+        <span class="lab l mono">Después</span><span class="lab r mono">Antes</span>
+        <div class="handle" id="baHandle"></div>
+        <div class="knob" id="baKnob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></div>
+        <span class="hint">Arrastra para comparar</span>
+      </div>
+      <div class="txt">
+        <span class="tag mono" style="align-self:flex-start">Proyecto destacado · Lora del Río</span>
+        <h2 class="split">Un piso entero, renovado de arriba abajo.</h2>
+        <p>Reforma integral de una vivienda en Lora del Río: distribución, albañilería, cocina, baño, suelos, alicatados y pintura. Una sola empresa, un solo interlocutor y un presupuesto cerrado desde el primer día.</p>
+        <div class="facts" style="margin-top:28px">
+          <div class="row">
+            <div><span class="mono">Tipo</span><b>Reforma integral</b></div>
+            <div><span class="mono">Ubicación</span><b>Lora del Río</b></div>
+            <div><span class="mono">Duración</span><b>3 meses</b></div>
+          </div>
+          <div class="bot"><span>¿Tienes un proyecto parecido?</span><a href="#presupuesto" class="btn btn-dark"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Cuéntanoslo</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DARK: SIGNS -->
+<section class="dark">
+  <div class="glow"></div>
+  <div class="wrap inner">
+    <div>
+      <span class="tag glass mono rv">Tu casa te avisa</span>
+      <h2 class="split">Pequeñas señales que piden una reforma.</h2>
+      <p class="rv">Una humedad o una grieta hoy son una reparación sencilla; dentro de un año pueden ser una obra mayor. Si reconoces alguna, te hacemos una visita y te decimos qué conviene hacer.</p>
+      <div class="ph clip" id="signPh"><img id="signImg" src="https://images.unsplash.com/photo-1444419988131-046ed4e5ffd6?auto=format&fit=crop&w=1100&q=80" alt="Habitación antigua con papel pintado despegado y suelo dañado" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="signs" id="signs"></div>
+      <div class="ctas rv">
+        <a href="#presupuesto" class="btn btn-amber"><span class="ic"><svg><use href="#i-home"/></svg></span>Pedir visita sin compromiso</a>
+        <a href="tel:+34651996112" class="btn btn-light"><span class="ic"><svg><use href="#i-phone"/></svg></span>651 996 112</a>
+      </div>
+      <p class="note rv"><svg><use href="#i-shield"/></svg>Trabajamos con seguro de responsabilidad civil y garantía según los plazos legales.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec" id="proceso">
+  <div class="wrap">
+    <span class="tag mono rv">Cómo trabajamos</span>
+    <div class="phead">
+      <h2 class="split">Un proceso claro, de principio a fin.</h2>
+      <p class="lead rv">Toca cada paso para ver qué pasa en él. Sin letra pequeña y sin sustos en la factura.</p>
+    </div>
+    <div class="proc">
+      <div class="steps" id="steps" role="tablist" aria-label="Pasos del proceso"></div>
+      <div class="pview rv" id="pview">
+        <div class="ctrl"><button id="pplay" aria-label="Pausar recorrido automático"><svg id="pplayIc"><use href="#i-pause"/></svg><span>Pausar</span></button></div>
+        <div class="big" id="pbig"><span class="d" id="pnum">01</span><small id="pcap" class="d">Llamada, WhatsApp o formulario</small></div>
+      </div>
+    </div>
+    <div class="pay rv">
+      <div>
+        <span class="mono" style="color:var(--ink-3)">Formas de pago</span>
+        <h3>Pagas según avanza la obra</h3>
+        <p>Nada de pagarlo todo por adelantado. Toca cada fase para ver cuándo se paga.</p>
+        <div class="paymeta"><span class="chip">Efectivo</span><span class="chip">Transferencia bancaria</span><span class="chip">Precios sin IVA</span></div>
+      </div>
+      <div>
+        <div class="paybar" id="paybar" role="tablist" aria-label="Fases de pago">
+          <button class="pseg on" style="flex:20" data-i="0" role="tab" aria-selected="true"><span>01</span><b>20%</b></button>
+          <button class="pseg" style="flex:40" data-i="1" role="tab" aria-selected="false"><span>02</span><b>40%</b></button>
+          <button class="pseg" style="flex:40" data-i="2" role="tab" aria-selected="false"><span>03</span><b>40%</b></button>
+        </div>
+        <p class="paytxt" id="paytxt">Un 20% al aceptar el presupuesto, para reservar fecha y encargar materiales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="nosotros" style="padding-top:20px">
+  <div class="wrap about">
+    <div class="ph clip"><img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=1000&q=80" alt="Dos profesionales trabajando en una pared sobre escaleras" loading="lazy">
+      <div class="badge"><b>+20</b><span>años de oficio<br>como albañil</span></div>
+    </div>
+    <div class="txt">
+      <span class="tag mono rv">Quiénes somos</span>
+      <h2 class="split">Detrás de Montero hay un albañil de los de siempre.</h2>
+      <p class="rv">Montero es Alberto Montero: más de 20 años de oficio, afán de superación y muchas obras rodadas por toda la provincia. Hoy dirige un equipo propio de tres profesionales que trabajan como él lo haría en su casa.</p>
+      <p class="rv">Formalidad en lo que se firma y trato cercano en el día a día. Siempre dispuestos a hacer lo correcto, aunque cueste un poco más.</p>
+      <blockquote class="rv">Una obra se gana el día que se entrega, no el día que se firma.</blockquote>
+      <div class="vals rv"><span class="chip">Confianza</span><span class="chip">Calidad</span><span class="chip">Seriedad</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap rev">
+    <div class="l rv">
+      <span class="tag glass mono" style="align-self:flex-start">Opiniones</span>
+      <h2 class="split">Lo que dicen nuestros clientes.</h2>
+      <p>Estamos reuniendo las opiniones de los clientes con los que ya hemos trabajado. Muy pronto podrás leerlas aquí y en Google.</p>
+      <a href="https://wa.me/34651996112?text=Hola%20Alberto%2C%20quiero%20dejar%20mi%20opini%C3%B3n%20sobre%20vuestro%20trabajo" target="_blank" rel="noopener" class="btn btn-amber" style="margin-top:28px"><span class="ic"><svg><use href="#i-star"/></svg></span>¿Has trabajado con nosotros? Opina</a>
+    </div>
+    <div class="r">
+      <div class="pcard rv"><div class="fi"><svg><use href="#i-handshake"/></svg></div><h3>Lo acordado, por escrito</h3><p>Presupuesto cerrado con mano de obra y materiales. Sin partidas sorpresa al final.</p></div>
+      <div class="pcard rv" style="--d:80ms"><div class="fi"><svg><use href="#i-cal"/></svg></div><h3>Plazos que se cumplen</h3><p>Te damos una fecha de inicio y de fin, y te avisamos de cualquier cambio.</p></div>
+      <div class="pcard wide rv" style="--d:160ms"><div><div class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><h3 style="margin-top:10px">Tu opinión nos ayuda a crecer</h3><p>Si ya te hicimos una reforma, cuéntanos qué tal fue.</p></div><a href="#presupuesto" class="btn btn-dark"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Empezar mi reforma</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="sec" id="zonas" style="padding-top:20px">
+  <div class="wrap areas">
+    <div class="l">
+      <span class="tag mono rv">Zonas de trabajo</span>
+      <h2 class="split">Reformas cerca de ti, en toda Sevilla.</h2>
+      <p class="rv">Con base en Lora del Río, trabajamos en Sevilla capital y en toda la provincia. Toca tu localidad y te confirmamos disponibilidad.</p>
+      <div class="towns rv" id="towns"></div>
+      <p class="towns-msg" id="townsMsg" aria-live="polite"></p>
+    </div>
+    <div class="ainfo">
+      <div class="aitem rv"><div class="fi"><svg><use href="#i-pin"/></svg></div><div><h3>Sevilla capital y provincia</h3><p>Lora del Río, Sevilla, Carmona, La Rinconada, Écija y alrededores.</p></div></div>
+      <div class="aitem rv" style="--d:80ms"><div class="fi"><svg><use href="#i-clock"/></svg></div><div><h3>Horario amplio</h3><p>Lunes a viernes, de 8:00 a 14:00 y de 16:00 a 20:00.</p></div></div>
+      <div class="aitem rv" style="--d:160ms"><div class="fi"><svg><use href="#i-users"/></svg></div><div><h3>Particulares, locales y empresas</h3><p>Viviendas, locales comerciales, oficinas, comunidades de vecinos y subcontratas para empresas.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOBS -->
+<section class="wrap" style="padding-bottom:40px">
+  <div class="jobs rv">
+    <div><span class="mono">Trabaja con nosotros</span><h3 style="margin-top:6px">¿Eres profesional de la construcción?</h3><p>Seguimos creciendo. Si eres albañil, alicatador, pintor o tienes oficio, escríbenos.</p></div>
+    <a href="https://wa.me/34651996112?text=Hola%20Alberto%2C%20me%20gustar%C3%ADa%20trabajar%20con%20vosotros" target="_blank" rel="noopener" class="btn btn-dark"><span class="ic"><svg><use href="#i-wa"/></svg></span>Escríbenos por WhatsApp</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" style="padding-top:80px">
+  <div class="wrap faq">
+    <div class="l">
+      <span class="tag mono rv">Preguntas frecuentes</span>
+      <h2 class="split">Lo que siempre nos preguntan.</h2>
+      <p class="rv">¿No encuentras tu duda? Llámanos o escríbenos y te respondemos sin compromiso.</p>
+      <a href="https://wa.me/34651996112" target="_blank" rel="noopener" class="btn btn-outline rv"><span class="ic"><svg><use href="#i-wa"/></svg></span>Preguntar por WhatsApp</a>
+    </div>
+    <div class="qs" id="qs"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="presupuesto">
+  <div class="glow"></div>
+  <div class="wrap inner">
+    <div class="l">
+      <span class="tag glass mono rv">Presupuesto sin compromiso</span>
+      <h2 class="split">Pongamos tu reforma en marcha.</h2>
+      <p class="rv">Cuéntanos qué necesitas y te llamamos para concertar una visita. El presupuesto es gratis y cerrado.</p>
+      <div class="clist rv">
+        <a href="tel:+34651996112"><span class="fi"><svg><use href="#i-phone"/></svg></span><span><small>Llámanos</small>651 996 112</span></a>
+        <a href="https://wa.me/34651996112" target="_blank" rel="noopener"><span class="fi"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>Escríbenos y envíanos fotos</span></a>
+        <a href="mailto:almonte25@hotmail.com"><span class="fi"><svg><use href="#i-mail"/></svg></span><span><small>Email</small>almonte25@hotmail.com</span></a>
+        <div><span class="fi"><svg><use href="#i-clock"/></svg></span><span><small>Horario</small>L–V · 8:00–14:00 y 16:00–20:00</span></div>
+      </div>
+    </div>
+    <form class="f rv" id="form" novalidate style="--d:120ms">
+      <h3>Pide tu presupuesto</h3>
+      <p class="sub">Tarda menos de un minuto.</p>
+      <div class="fld"><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
+      <div class="fld"><label for="f-tel">Teléfono *</label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+      <div class="fld"><label for="f-loc">Localidad *</label><input id="f-loc" name="localidad" list="locs" required><datalist id="locs"><option>Lora del Río</option><option>Sevilla</option><option>Carmona</option><option>La Rinconada</option><option>Écija</option></datalist></div>
+      <div class="fld"><label for="f-tipo">Tipo de reforma *</label><select id="f-tipo" name="tipo" required><option value="">Elige una opción</option><option>Reforma integral de vivienda</option><option>Reforma de cocina</option><option>Reforma de baño</option><option>Cambio de bañera por plato de ducha</option><option>Reforma de local u oficina</option><option>Pintura interior o exterior</option><option>Fachada, tejado o impermeabilización</option><option>Suelos y alicatados</option><option>Albañilería</option><option>Comunidad de vecinos</option><option>Mantenimiento y reparaciones</option><option>Otro</option></select></div>
+      <div class="fld"><label>¿Vivienda o local?</label><div class="seg"><label><input type="radio" name="espacio" value="Vivienda" checked><span>Vivienda</span></label><label><input type="radio" name="espacio" value="Local"><span>Local</span></label></div></div>
+      <div class="fld"><label for="f-m2">Metros cuadrados aprox.</label><input id="f-m2" name="m2" inputmode="numeric" placeholder="Ej. 80"></div>
+      <div class="fld"><label for="f-ppto">Presupuesto aproximado</label><select id="f-ppto" name="presupuesto"><option value="">Aún no lo sé</option><option>Menos de 3.000 €</option><option>3.000 – 10.000 €</option><option>10.000 – 25.000 €</option><option>25.000 – 50.000 €</option><option>Más de 50.000 €</option></select></div>
+      <div class="fld"><label for="f-fecha">¿Cuándo quieres empezar?</label><select id="f-fecha" name="fecha"><option>Lo antes posible</option><option>En 1–3 meses</option><option>En más de 3 meses</option><option>Solo estoy informándome</option></select></div>
+      <div class="fld"><label for="f-hora">Mejor horario para llamarte</label><select id="f-hora" name="horario"><option>Mañana (8:00–14:00)</option><option>Tarde (16:00–20:00)</option><option>Indiferente</option></select></div>
+      <div class="fld full"><label for="f-desc">Describe el trabajo</label><textarea id="f-desc" name="descripcion" placeholder="Ej. Quiero reformar el baño y cambiar la bañera por un plato de ducha…"></textarea></div>
+      <div class="foot">
+        <small>Las fotos del espacio nos las puedes mandar por WhatsApp después de enviar el formulario.</small>
+        <button class="btn btn-dark" type="submit"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Enviar solicitud</button>
+      </div>
+      <div class="ok" aria-live="polite">
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div>
+        <h3>¡Gracias! Hemos recibido tu solicitud</h3>
+        <p>Te llamaremos lo antes posible para concertar la visita. Si quieres, envíanos ya las fotos del espacio por WhatsApp.</p>
+        <a href="https://wa.me/34651996112" target="_blank" rel="noopener" class="btn btn-amber"><span class="ic"><svg><use href="#i-wa"/></svg></span>Enviar fotos por WhatsApp</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a href="#inicio" class="brand"><svg style="color:var(--navy)"><use href="#logo"/></svg><span class="wm">MONTERO<small>DECORACIÓN &amp; MONTAJE</small></span></a>
+        <h4>Reformas con oficio. Precios cerrados.</h4>
+        <p>Reformas integrales, cocinas, baños, locales, pintura y fachadas en Lora del Río, Sevilla capital y provincia.</p>
+        <div class="fcon">
+          <a href="tel:+34651996112"><span class="fi"><svg><use href="#i-phone"/></svg></span>651 996 112</a>
+          <a href="mailto:almonte25@hotmail.com"><span class="fi"><svg><use href="#i-mail"/></svg></span>almonte25@hotmail.com</a>
+          <a href="#zonas"><span class="fi"><svg><use href="#i-pin"/></svg></span>Lora del Río · Sevilla y provincia</a>
+        </div>
+      </div>
+      <div class="fcol"><span class="mono">Navegación</span><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Nosotros</a><a href="#presupuesto">Contacto</a></div>
+      <div class="fcol" id="fserv"><span class="mono">Servicios</span></div>
+      <div class="fcol"><span class="mono">Horario</span><p>Lunes a viernes</p><p>8:00 – 14:00</p><p>16:00 – 20:00</p><p style="color:var(--ink-3)">Sábados y domingos: cerrado</p></div>
+    </div>
+    <div class="fbot"><span>© <span id="yr">2026</span> Montero Decoración &amp; Montaje. Todos los derechos reservados.</span><nav><a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a></nav></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/34651996112?text=Hola%20Alberto%2C%20quiero%20pedir%20presupuesto%20para%20una%20reforma" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#i-wa"/></svg><span class="tip">¿Hablamos por WhatsApp?</span></a>
+<div class="callbar"><a href="tel:+34651996112" class="btn btn-outline"><span class="ic"><svg><use href="#i-phone"/></svg></span>Llamar</a><a href="#presupuesto" class="btn btn-dark"><span class="ic"><svg><use href="#i-file"/></svg></span>Presupuesto</a></div>
+
+<!-- Service sheet -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle" aria-hidden="true">
+  <div class="sh-img"><span class="grab"></span><img id="shImg" alt=""><span class="num mono" id="shNum">01</span><button class="x" id="shClose" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button></div>
+  <div class="sh-body"><h3 id="shTitle"></h3><p id="shDesc"></p><ul id="shList"></ul></div>
+  <div class="sh-foot">
+    <div class="pager"><button id="shPrev" aria-label="Servicio anterior"><svg><use href="#i-left"/></svg></button><button id="shNext" aria-label="Servicio siguiente"><svg><use href="#i-arrow"/></svg></button></div>
+    <a href="#presupuesto" class="btn btn-dark" id="shCta"><span class="ic"><svg><use href="#i-file"/></svg></span>Presupuesto para esto</a>
+  </div>
+</div>
+
+<script>
+(() => {
+const U = (id, w=1200) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ico = n => `<svg><use href="#i-${n}"/></svg>`;
+
+/* ---------- Data ---------- */
+const SERV = [
+  {t:'Reformas integrales', s:'Viviendas completas, de la distribución a los acabados, con una sola empresa al frente.', img:'1554995207-c18c203602cb', tipo:'Reforma integral de vivienda',
+   d:'Nos encargamos de toda la obra: derribos, albañilería, instalaciones, suelos, alicatados, carpintería y pintura. Un único interlocutor y un presupuesto cerrado con mano de obra y materiales.',
+   l:['Estudio de la vivienda y propuesta de distribución','Albañilería, tabiquería y derribos','Cocina y baños completos','Suelos, alicatados y pintura','Retirada de escombros y limpieza final']},
+  {t:'Reforma de cocinas', s:'Cocinas prácticas y bonitas, pensadas para cómo cocinas tú.', img:'1556911220-bff31c812dba', tipo:'Reforma de cocina',
+   d:'Renovamos tu cocina de principio a fin: redistribución, alicatado o revestimiento, suelo, encimera, muebles y remates. Te ayudamos a elegir materiales que aguanten el uso diario.',
+   l:['Desmontaje y retirada de la cocina antigua','Alicatados, revestimientos y suelos','Montaje de muebles y encimera','Preparación para electrodomésticos','Acabados y limpieza final']},
+  {t:'Reforma de baños', s:'Baños nuevos en pocos días, también cambio de bañera por plato de ducha.', img:'1584622650111-993a426fbf0a', tipo:'Reforma de baño',
+   d:'Desde un cambio de bañera por plato de ducha hasta un baño completamente nuevo. Trabajamos rápido, limpio y con materiales de calidad para que el baño quede como lo imaginaste.',
+   l:['Cambio de bañera por plato de ducha','Alicatado y suelo nuevos','Sanitarios, mueble y mampara','Impermeabilización de la zona de ducha','Obra limpia y sin escombros']},
+  {t:'Locales y oficinas', s:'Adecuación de locales comerciales y oficinas listos para abrir.', img:'1497366811353-6870744d04b2', tipo:'Reforma de local u oficina',
+   d:'Reformamos locales comerciales y oficinas para que puedas abrir cuanto antes. Ajustamos plazos a tu actividad y trabajamos también como subcontrata para empresas.',
+   l:['Adecuación de locales a tu negocio','Distribución con tabiquería','Suelos, techos y pintura','Planificación para cumplir tu fecha de apertura','Subcontratas para empresas del sector']},
+  {t:'Pintura interior y exterior', s:'Paredes, techos y fachadas con un acabado limpio y duradero.', img:'1717281234297-3def5ae3eee1', tipo:'Pintura interior o exterior',
+   d:'Pintamos viviendas, locales y exteriores. Preparamos bien las superficies, protegemos muebles y suelos, y dejamos todo recogido al terminar.',
+   l:['Preparación y alisado de paredes','Pintura de interiores y techos','Pintura de fachadas y exteriores','Protección de muebles y suelos','Limpieza al terminar']},
+  {t:'Fachadas y tejados', s:'Rehabilitación de fachadas, tejados e impermeabilización.', img:'1580747244280-08248054e21a', tipo:'Fachada, tejado o impermeabilización',
+   d:'Reparamos y rehabilitamos fachadas, tejados y cubiertas, y acabamos con humedades y filtraciones. También trabajamos para comunidades de vecinos.',
+   l:['Rehabilitación y pintura de fachadas','Reparación de tejados y cubiertas','Impermeabilización de terrazas','Solución de humedades y filtraciones','Trabajos para comunidades de vecinos']},
+];
+const SIGNS = [
+  {t:'Humedades y manchas', d:'Manchas oscuras, pintura que se abomba o olor a humedad suelen indicar filtraciones o falta de impermeabilización. Cuanto antes se trate, más sencilla es la solución.', img:'1444419988131-046ed4e5ffd6'},
+  {t:'Grietas en paredes o techos', d:'Las fisuras pequeñas pueden ser solo estéticas, pero si crecen o aparecen en diagonal conviene que un profesional las revise.', img:'1634586648651-f1fb9ec10d90'},
+  {t:'Azulejos sueltos o suelos dañados', d:'Baldosas que suenan huecas, se mueven o se rompen dejan pasar el agua y empeoran con el tiempo. Es buen momento para renovar.', img:'1731168273756-e02cae42265b'},
+  {t:'Baño o cocina que se han quedado pequeños', d:'Si el espacio ya no se adapta a tu día a día, una buena redistribución puede cambiar por completo cómo vives tu casa.', img:'1618832515490-e181c4794a45'},
+];
+const STEPS = [
+  {t:'Nos cuentas qué necesitas', cap:'Llamada, WhatsApp o formulario', d:'Llámanos, escríbenos por WhatsApp o rellena el formulario. Nos cuentas la idea, la localidad y cuándo te viene bien que pasemos.', tags:['Respuesta rápida','Fotos por WhatsApp'], img:'1772442198624-4fc4d7281e89'},
+  {t:'Visitamos la obra', cap:'Visita sin compromiso', d:'Vamos a verlo en persona, medimos y te asesoramos sobre materiales y opciones. La visita no tiene ningún coste.', tags:['Sin coste','Asesoramiento'], img:'1634586648651-f1fb9ec10d90'},
+  {t:'Presupuesto cerrado', cap:'Mano de obra y materiales', d:'Te enviamos un presupuesto cerrado con mano de obra y materiales. Lo que firmas es lo que pagas, sin partidas sorpresa.', tags:['Precio cerrado','Plazos por escrito'], img:'1505798577917-a65157d3320a'},
+  {t:'Obra y entrega', cap:'Obra limpia y garantía', d:'Ejecutamos la reforma con nuestro equipo, te mantenemos informado y la entregamos limpia, con escombros retirados y garantía en los trabajos.', tags:['Equipo propio','Retirada de escombros','Garantía'], img:'1554995207-c18c203602cb'},
+];
+const PAY = [
+  'Un 20% al aceptar el presupuesto, para reservar fecha y encargar materiales.',
+  'Un 40% cuando la obra ya muestra sus primeros resultados y ves el avance con tus propios ojos.',
+  'El 40% restante al finalizar, una vez revisamos juntos la obra terminada.',
+];
+const FAQ = [
+  ['¿Cuánto tarda una reforma de baño?', 'Depende del tamaño y de lo que se cambie. Un cambio de bañera por plato de ducha se resuelve en muy poco tiempo y un baño completo suele llevar unos días. Tras la visita te damos un plazo concreto por escrito.'],
+  ['¿Hace falta licencia para la obra?', 'Depende del tipo de obra y del ayuntamiento. Te lo explicamos en la visita para que sepas qué necesitas antes de empezar.'],
+  ['¿Dejáis la obra limpia?', 'Sí. Protegemos muebles y suelos, recogemos cada día y la retirada de escombros está incluida.'],
+  ['¿Cuándo se paga la reforma?', 'En tres fases: un 20% al aceptar el presupuesto, un 40% cuando la obra muestra los primeros resultados y el 40% restante al terminar. Aceptamos efectivo y transferencia bancaria.'],
+  ['¿El presupuesto incluye IVA?', 'Nuestros precios se indican sin IVA. En el presupuesto lo verás desglosado para que no haya dudas.'],
+  ['¿La visita y el presupuesto tienen coste?', 'No. La visita es sin compromiso y el presupuesto es gratuito y cerrado, con mano de obra y materiales.'],
+  ['¿Qué garantía tienen los trabajos?', 'Los trabajos tienen garantía según los plazos legales de la construcción, y contamos con seguro de responsabilidad civil.'],
+  ['¿Trabajáis con empresas y comunidades?', 'Sí. Trabajamos para particulares, locales comerciales, comunidades de vecinos y como subcontrata para empresas.'],
+];
+const TOWNS = ['Lora del Río','Sevilla capital','Carmona','La Rinconada','Écija','Alcalá del Río','Peñaflor','Resto de la provincia'];
+
+/* ---------- Build: services ---------- */
+const sgrid = document.getElementById('sgrid');
+sgrid.innerHTML = SERV.map((s,i)=>`
+  <button class="scard rv" style="--d:${(i%3)*80}ms" data-i="${i}" aria-haspopup="dialog">
+    <img src="${U(s.img,900)}" alt="" loading="lazy">
+    <span class="num mono">${String(i+1).padStart(2,'0')}</span>
+    <span class="arrow">${ico('arrow')}</span>
+    <span class="info"><h3>${s.t}</h3><p>${s.s}</p><span class="more">Ver qué incluye ${'<svg width="14" height="14"><use href="#i-arrow"/></svg>'}</span></span>
+  </button>`).join('');
+document.getElementById('fserv').insertAdjacentHTML('beforeend', SERV.map((s,i)=>`<a href="#servicios" data-open="${i}">${s.t}</a>`).join(''));
+
+/* ---------- Build: signs ---------- */
+const signs = document.getElementById('signs');
+signs.innerHTML = SIGNS.map((s,i)=>`
+  <div class="sign rv ${i===0?'on':''}" style="--d:${i*70}ms">
+    <button aria-expanded="${i===0}" data-i="${i}"><span class="n mono">${String(i+1).padStart(2,'0')}</span><h3>${s.t}</h3><span class="pl"></span></button>
+    <div class="acc"><div><p>${s.d}</p></div></div>
+  </div>`).join('');
+const signImg = document.getElementById('signImg'), signPh = document.getElementById('signPh');
+signs.addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  const i = +b.dataset.i, item = b.parentElement, wasOn = item.classList.contains('on');
+  signs.querySelectorAll('.sign').forEach(s=>{s.classList.remove('on');s.querySelector('button').setAttribute('aria-expanded','false')});
+  if(!wasOn){ item.classList.add('on'); b.setAttribute('aria-expanded','true'); swapImg(signPh, signImg, U(SIGNS[i].img,1100)); }
+});
+function swapImg(wrap, img, src){
+  if(img.src===src) return;
+  wrap.classList.add('swap');
+  const pre = new Image(); pre.src = src;
+  const go = ()=>{ img.src = src; requestAnimationFrame(()=>wrap.classList.remove('swap')); };
+  setTimeout(()=> pre.complete ? go() : (pre.onload = go, pre.onerror = go), 220);
+}
+
+/* ---------- Build: process stepper ---------- */
+const stepsEl = document.getElementById('steps'), pview = document.getElementById('pview');
+stepsEl.innerHTML = STEPS.map((s,i)=>`
+  <div class="step rv ${i===0?'on':''}" style="--d:${i*70}ms">
+    <button role="tab" aria-selected="${i===0}" data-i="${i}"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${s.t}</h3><svg class="chev"><use href="#i-chev"/></svg></button>
+    <div class="acc"><div><p>${s.d}</p><ul>${s.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></div>
+    <span class="bar"></span>
+  </div>`).join('');
+pview.insertAdjacentHTML('afterbegin', STEPS.map((s,i)=>`<img src="${U(s.img,1100)}" alt="${s.t}" loading="lazy" class="${i===0?'on':''}">`).join(''));
+const pImgs = pview.querySelectorAll('img'), pbig = document.getElementById('pbig'), pnum = document.getElementById('pnum'), pcap = document.getElementById('pcap');
+const pplay = document.getElementById('pplay'), pplayIc = document.getElementById('pplayIc');
+let cur = 0, auto = !reduce, inView = false, hovering = false, barAnim = null;
+const DUR = 6000;
+function setStep(i, user){
+  if(i===cur && !user) return;
+  cur = i;
+  stepsEl.querySelectorAll('.step').forEach((s,k)=>{
+    s.classList.toggle('on',k===i); s.querySelector('button').setAttribute('aria-selected',k===i);
+    s.querySelector('.bar').getAnimations().forEach(a=>a.cancel());
+  });
+  pImgs.forEach((im,k)=>im.classList.toggle('on',k===i));
+  pbig.classList.add('swap');
+  setTimeout(()=>{ pnum.textContent=String(i+1).padStart(2,'0'); pcap.textContent=STEPS[i].cap; pbig.classList.remove('swap'); },200);
+  runBar();
+}
+function runBar(){
+  if(barAnim){ barAnim.cancel(); barAnim=null; }
+  if(!auto || !inView) return;
+  const bar = stepsEl.querySelectorAll('.step')[cur].querySelector('.bar');
+  barAnim = bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:DUR,easing:'linear',fill:'forwards'});
+  if(hovering) barAnim.pause();
+  barAnim.onfinish = ()=> setStep((cur+1)%STEPS.length);
+}
+stepsEl.addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) setStep(+b.dataset.i, true); });
+stepsEl.addEventListener('keydown', e=>{
+  if(!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key)) return;
+  e.preventDefault(); const n=(cur+(e.key==='ArrowDown'||e.key==='ArrowRight'?1:-1)+STEPS.length)%STEPS.length;
+  setStep(n,true); stepsEl.querySelectorAll('.step button')[n].focus();
+});
+const procEl = document.querySelector('.proc');
+procEl.addEventListener('pointerenter', e=>{ if(e.pointerType==='mouse'){ hovering=true; barAnim&&barAnim.pause(); }});
+procEl.addEventListener('pointerleave', e=>{ if(e.pointerType==='mouse'){ hovering=false; barAnim&&barAnim.play(); }});
+function setAuto(v){
+  auto=v; pplayIc.innerHTML = `<use href="#i-${v?'pause':'play'}"/>`;
+  pplay.querySelector('span').textContent = v?'Pausar':'Reproducir';
+  pplay.setAttribute('aria-label', v?'Pausar recorrido automático':'Reproducir recorrido automático');
+  runBar();
+}
+pplay.addEventListener('click', ()=>setAuto(!auto));
+setAuto(auto);
+new IntersectionObserver(([en])=>{ inView = en.isIntersecting; runBar(); },{threshold:.35}).observe(procEl);
+document.addEventListener('visibilitychange', ()=>{ if(!barAnim) return; document.hidden ? barAnim.pause() : (!hovering && barAnim.play()); });
+
+/* ---------- Payment ---------- */
+const paybar = document.getElementById('paybar'), paytxt = document.getElementById('paytxt');
+paybar.addEventListener('click', e=>{
+  const b = e.target.closest('.pseg'); if(!b || b.classList.contains('on')) return;
+  paybar.querySelectorAll('.pseg').forEach(x=>{x.classList.toggle('on',x===b); x.setAttribute('aria-selected',x===b);});
+  paytxt.classList.add('swap'); setTimeout(()=>{ paytxt.textContent = PAY[+b.dataset.i]; paytxt.classList.remove('swap'); },180);
+});
+
+/* ---------- FAQ ---------- */
+const qs = document.getElementById('qs');
+qs.innerHTML = FAQ.map(([q,a],i)=>`<div class="q rv" style="--d:${i*40}ms"><button aria-expanded="false">${q}<span class="pl"></span></button><div class="acc"><div><p>${a}</p></div></div></div>`).join('');
+qs.addEventListener('click', e=>{
+  const b=e.target.closest('button'); if(!b) return; const q=b.parentElement, on=!q.classList.contains('on');
+  q.classList.toggle('on',on); b.setAttribute('aria-expanded',on);
+});
+
+/* ---------- Towns ---------- */
+const towns = document.getElementById('towns'), townsMsg = document.getElementById('townsMsg');
+towns.innerHTML = TOWNS.map(t=>`<button class="town">${ico('pin')}${t}</button>`).join('');
+towns.addEventListener('click', e=>{
+  const b=e.target.closest('.town'); if(!b) return;
+  towns.querySelectorAll('.town').forEach(x=>x.classList.toggle('on',x===b));
+  const name = b.textContent.trim();
+  townsMsg.innerHTML = `Sí, trabajamos en <b>${name}</b>. <a href="#presupuesto" style="color:var(--ink);text-decoration:underline;text-underline-offset:3px">Pide tu visita</a>.`;
+  const loc = document.getElementById('f-loc'); if(!loc.value && name!=='Resto de la provincia') loc.value = name.replace(' capital','');
+});
+
+/* ---------- Marquee duplicate ---------- */
+const mt = document.getElementById('mtrack'); mt.innerHTML += mt.innerHTML;
+
+/* ---------- Split headings into words ---------- */
+document.querySelectorAll('.split').forEach(el=>{
+  let i=0;
+  const walk = node=>{
+    [...node.childNodes].forEach(n=>{
+      if(n.nodeType===3){
+        const frag=document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part=>{
+          if(!part) return;
+          if(/^\s+$/.test(part)) frag.appendChild(document.createTextNode(' '));
+          else { const s=document.createElement('span'); s.className='w'; s.style.setProperty('--i',i++); s.textContent=part; frag.appendChild(s); }
+        });
+        n.replaceWith(frag);
+      } else if(n.nodeType===1) walk(n);
+    });
+  };
+  walk(el);
+  el.setAttribute('aria-label', el.textContent.replace(/\s+/g,' ').trim());
+});
+
+/* ---------- Reveal on scroll ---------- */
+const io = new IntersectionObserver(ens=>ens.forEach(en=>{
+  if(!en.isIntersecting) return;
+  en.target.classList.add('in'); io.unobserve(en.target);
+  en.target.querySelectorAll&&en.target.querySelectorAll('.count').forEach(countUp);
+}),{rootMargin:'0px 0px -8% 0px',threshold:.12});
+document.querySelectorAll('.split,.rv,.clip,.stat').forEach(el=>io.observe(el));
+function countUp(el){
+  const to=+el.dataset.to; if(reduce||to===0){el.textContent=to;return;}
+  const t0=performance.now(), d=1600;
+  const tick=t=>{ const p=Math.min(1,(t-t0)/d), e=1-Math.pow(1-p,4); el.textContent=Math.round(to*e); if(p<1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+
+/* ---------- Nav ---------- */
+const nav=document.getElementById('nav'), burger=document.getElementById('burger'), mm=document.getElementById('mmenu');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+const toggleMenu = v=>{ nav.classList.toggle('open',v); mm.classList.toggle('open',v); burger.setAttribute('aria-expanded',v); document.body.style.overflow=v?'hidden':''; };
+burger.addEventListener('click',()=>toggleMenu(!mm.classList.contains('open')));
+mm.querySelectorAll('a').forEach((a,i)=>{ a.style.transitionDelay=`${60+i*40}ms`; a.addEventListener('click',()=>toggleMenu(false)); });
+const navLinks=[...nav.querySelectorAll('ul a')];
+const secIO=new IntersectionObserver(ens=>ens.forEach(en=>{ if(en.isIntersecting){ navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id)); }}),{rootMargin:'-45% 0px -50% 0px'});
+navLinks.forEach(a=>{ const s=document.querySelector(a.getAttribute('href')); s&&secIO.observe(s); });
+
+/* ---------- Before / after slider (1:1 pointer tracking) ---------- */
+const ba=document.getElementById('ba'), after=document.getElementById('baAfter'), handle=document.getElementById('baHandle'), knob=document.getElementById('baKnob');
+let pct=50, dragging=false;
+function setPct(p){
+  pct=Math.max(0,Math.min(100,p));
+  after.style.clipPath=`inset(0 ${100-pct}% 0 0)`;
+  handle.style.left=pct+'%'; knob.style.left=pct+'%';
+  ba.setAttribute('aria-valuenow',Math.round(pct));
+}
+const pFrom = e=>{ const r=ba.getBoundingClientRect(); return (e.clientX-r.left)/r.width*100; };
+ba.addEventListener('pointerdown',e=>{ if(dragging) return; dragging=true; ba.setPointerCapture(e.pointerId); ba.classList.add('drag','used'); setPct(pFrom(e)); });
+ba.addEventListener('pointermove',e=>{ if(dragging) setPct(pFrom(e)); });
+const endDrag=()=>{ dragging=false; ba.classList.remove('drag'); };
+ba.addEventListener('pointerup',endDrag); ba.addEventListener('pointercancel',endDrag);
+ba.addEventListener('keydown',e=>{ if(e.key==='ArrowLeft'){setPct(pct-5);ba.classList.add('used');e.preventDefault();} if(e.key==='ArrowRight'){setPct(pct+5);ba.classList.add('used');e.preventDefault();} });
+// gentle hint once on first view
+if(!reduce){
+  new IntersectionObserver(([en],o)=>{ if(!en.isIntersecting) return; o.disconnect();
+    setTimeout(()=>{ if(ba.classList.contains('used')) return;
+      const t0=performance.now();
+      const tick=t=>{ if(ba.classList.contains('used')) return; const p=Math.min(1,(t-t0)/1800); setPct(50+Math.sin(p*Math.PI*2)*14*(1-p)); if(p<1) requestAnimationFrame(tick); else setPct(50); };
+      requestAnimationFrame(tick);
+    },700);
+  },{threshold:.5}).observe(ba);
+}
+
+/* ---------- Service sheet ---------- */
+const sheet=document.getElementById('sheet'), scrim=document.getElementById('scrim');
+const shImg=document.getElementById('shImg'), shNum=document.getElementById('shNum'), shTitle=document.getElementById('shTitle'), shDesc=document.getElementById('shDesc'), shList=document.getElementById('shList'), shCta=document.getElementById('shCta');
+let shI=0, lastFocus=null;
+function fillSheet(i){
+  const s=SERV[i]; shI=i;
+  shImg.src=U(s.img,1100); shImg.alt=s.t; shNum.textContent=`${String(i+1).padStart(2,'0')} / ${String(SERV.length).padStart(2,'0')}`;
+  shTitle.textContent=s.t; shDesc.textContent=s.d;
+  shList.innerHTML=s.l.map(x=>`<li>${ico('check')}<span>${x}</span></li>`).join('');
+}
+function openSheet(i){
+  lastFocus=document.activeElement; fillSheet(i);
+  sheet.style.transform=''; sheet.classList.add('on'); scrim.classList.add('on'); sheet.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  setTimeout(()=>document.getElementById('shClose').focus({preventScroll:true}),60);
+}
+function closeSheet(){
+  sheet.style.transform=''; sheet.classList.remove('on'); scrim.classList.remove('on'); sheet.setAttribute('aria-hidden','true');
+  document.body.style.overflow=''; lastFocus&&lastFocus.focus({preventScroll:true});
+}
+function goSheet(dir){
+  sheet.classList.add('swap');
+  setTimeout(()=>{ fillSheet((shI+dir+SERV.length)%SERV.length); sheet.querySelector('.sh-body').scrollTop=0; requestAnimationFrame(()=>sheet.classList.remove('swap')); },180);
+}
+sgrid.addEventListener('click',e=>{ const c=e.target.closest('.scard'); if(c) openSheet(+c.dataset.i); });
+document.getElementById('fserv').addEventListener('click',e=>{ const a=e.target.closest('[data-open]'); if(a){ e.preventDefault(); openSheet(+a.dataset.open); }});
+scrim.addEventListener('click',closeSheet);
+document.getElementById('shClose').addEventListener('click',closeSheet);
+document.getElementById('shPrev').addEventListener('click',()=>goSheet(-1));
+document.getElementById('shNext').addEventListener('click',()=>goSheet(1));
+shCta.addEventListener('click',()=>{ document.getElementById('f-tipo').value=SERV[shI].tipo; closeSheet(); });
+document.addEventListener('keydown',e=>{
+  if(!sheet.classList.contains('on')) return;
+  if(e.key==='Escape') closeSheet();
+  if(e.key==='Tab'){ const f=[...sheet.querySelectorAll('button,a')]; const first=f[0], last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();} else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();} }
+});
+// Swipe down to dismiss on mobile (velocity aware, rubber-band upwards)
+(()=>{
+  const img=sheet.querySelector('.sh-img'); let y0=0,t0=0,dy=0,active=false;
+  img.addEventListener('pointerdown',e=>{ if(innerWidth>640||e.target.closest('button')) return; active=true; y0=e.clientY; t0=performance.now(); dy=0; img.setPointerCapture(e.pointerId); sheet.style.transition='none'; });
+  img.addEventListener('pointermove',e=>{ if(!active) return; dy=e.clientY-y0; const y = dy<0 ? -Math.pow(-dy,.6) : dy; sheet.style.transform=`translateY(${y}px)`; });
+  const end=()=>{ if(!active) return; active=false; sheet.style.transition='';
+    const v=dy/(performance.now()-t0);
+    if(dy>120||v>0.5) closeSheet(); else sheet.style.transform='';
+  };
+  img.addEventListener('pointerup',end); img.addEventListener('pointercancel',end);
+})();
+
+/* ---------- Form → WhatsApp ---------- */
+const form=document.getElementById('form');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  let ok=true;
+  form.querySelectorAll('[required]').forEach(f=>{ const bad=!f.value.trim(); f.closest('.fld').classList.toggle('err',bad); if(bad&&ok){ok=false;f.focus();} });
+  if(!ok) return;
+  const d=new FormData(form);
+  const L=[['Nombre','nombre'],['Teléfono','telefono'],['Email','email'],['Localidad','localidad'],['Tipo de reforma','tipo'],['Espacio','espacio'],['m²','m2'],['Presupuesto aprox.','presupuesto'],['Empezar','fecha'],['Horario para llamar','horario'],['Descripción','descripcion']];
+  const txt='Hola Alberto, quiero pedir presupuesto:\n\n'+L.filter(([,k])=>(d.get(k)||'').trim()).map(([l,k])=>`• ${l}: ${d.get(k).trim()}`).join('\n');
+  window.open('https://wa.me/34651996112?text='+encodeURIComponent(txt),'_blank','noopener');
+  form.classList.add('sent');
+});
+form.addEventListener('input',e=>{ const f=e.target.closest('.fld'); if(f&&e.target.value.trim()) f.classList.remove('err'); });
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
