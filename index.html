@@ -913,10 +913,10 @@ const SERV = [
   {t:'Rehabilitación', short:'Rehabilitación', ic:'s-rehab', s:'Fachadas, tejados, humedades e impermeabilización para alargar la vida del edificio.', img:'1580747244280-08248054e21a', tipo:'Rehabilitación y fachadas',
    d:'Rehabilitamos fachadas, tejados y cubiertas, y acabamos con humedades y filtraciones. Devolvemos al edificio su aspecto y su solidez.',
    l:['Rehabilitación y pintura de fachadas','Reparación de tejados y cubiertas','Impermeabilización de terrazas','Solución de humedades y grietas','Refuerzos y reparaciones estructurales']},
-  {t:'Obra nueva', short:'Obra nueva', ic:'s-new', s:'Tu vivienda desde cero, con acabados cuidados y plazos claros.', img:'1706164971302-e30c0640cc3b', tipo:'Obra nueva',
+  {t:'Obra nueva', short:'Obra nueva', ic:'s-new', s:'Tu vivienda desde cero, con acabados cuidados y plazos claros.', img:'1706164971302-e30c0640cc3b', pos:'center 80%', tipo:'Obra nueva',
    d:'Construimos viviendas de obra nueva coordinándonos con tu arquitecto o técnico. Te acompañamos en cada fase hasta entregarte las llaves.',
    l:['Coordinación con arquitecto y técnicos','Cimentación, estructura y cerramientos','Instalaciones y acabados','Planificación por fases','Entrega llave en mano']},
-  {t:'Comunidades', short:'Comunidades', ic:'s-comm', s:'Obras y mantenimiento para comunidades de vecinos y administradores.', img:'1592276040264-e10344a6a10e', tipo:'Comunidad de vecinos',
+  {t:'Comunidades', short:'Comunidades', ic:'s-comm', s:'Obras y mantenimiento para comunidades de vecinos y administradores.', img:'1592276040264-e10344a6a10e', pos:'center 85%', tipo:'Comunidad de vecinos',
    d:'Trabajamos para comunidades de vecinos y administradores de fincas: fachadas, portales, escaleras, cubiertas y mantenimiento, molestando lo mínimo a los vecinos.',
    l:['Reforma de portales y escaleras','Fachadas y patios','Cubiertas e impermeabilización','Pintura de zonas comunes','Mantenimiento y reparaciones']},
 ];
@@ -953,7 +953,7 @@ const TOWNS = ['Lora del Río','Sevilla capital','Carmona','La Rinconada','Écij
 const sgrid=document.getElementById('sgrid');
 sgrid.innerHTML=SERV.map((s,i)=>`
   <button class="scard rv" style="--d:${(i%3)*80}ms" data-i="${i}" aria-haspopup="dialog">
-    <img src="${U(s.img,900)}" alt="" loading="lazy">
+    <img src="${U(s.img,900)}" alt="" loading="lazy" style="object-position:${s.pos||'center'}">
     <span class="num mono">${pad(i+1)}</span>
     <span class="arrow">${ico('arrow')}</span>
     <span class="info"><svg class="si"><use href="#${s.ic}"/></svg><h3>${s.t}</h3><p>${s.s}</p><span class="more">Ver qué incluye <svg width="14" height="14"><use href="#i-arrow"/></svg></span></span>
