@@ -1074,7 +1074,10 @@ const io=new IntersectionObserver(ens=>ens.forEach(en=>{
   if(!en.isIntersecting) return; en.target.classList.add('in'); io.unobserve(en.target);
   en.target.querySelectorAll('.count').forEach(countUp);
 }),{rootMargin:'0px 0px -8% 0px',threshold:.12});
-document.querySelectorAll('.split,.rv,.clip').forEach(el=>io.observe(el));
+document.querySelectorAll('.split,.rv').forEach(el=>io.observe(el));
+/* clip-path hides the target from IntersectionObserver, so watch its parent */
+const cio=new IntersectionObserver(ens=>ens.forEach(en=>{ if(!en.isIntersecting) return; en.target.querySelectorAll(':scope > .clip').forEach(c=>c.classList.add('in')); cio.unobserve(en.target); }),{rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.clip').forEach(el=>cio.observe(el.parentElement));
 function countUp(el){
   const to=+el.dataset.to; if(reduce||to===0){el.textContent=to;return;}
   const t0=performance.now(), d=1600;
