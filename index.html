@@ -1407,8 +1407,10 @@ const mq=matchMedia('(max-width:1020px)');
 function frame(){ const m=mq.matches;
   map.setAttribute('viewBox', m?'190 70 840 610':'0 0 1440 760');
   map.setAttribute('preserveAspectRatio', m?'xMidYMid meet':'xMidYMid slice');
-  const s=m?1.7:1; Object.values(pinFor).forEach(g=>g.querySelector('.sc').setAttribute('transform',`scale(${s})`));
-  vanScale=m?1.6:1; place(curPt,curDir,curTilt); }
+  const r=(map.clientWidth||1440)/(m?840:1440), s=m?Math.min(1.8,Math.max(1,.85/r)):1;
+  Object.values(pinFor).forEach(g=>g.querySelector('.sc').setAttribute('transform',`scale(${s.toFixed(2)})`));
+  vanScale=m?Math.min(1.6,Math.max(1,.8/r)):1; place(curPt,curDir,curTilt); }
+addEventListener('resize',()=>{ clearTimeout(frame._t); frame._t=setTimeout(frame,150); });
 let vanScale=1;
 
 /* van state */
