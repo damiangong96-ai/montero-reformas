@@ -522,7 +522,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 /* ---------- Zonas: mapa con ruta ---------- */
 .zhead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin:18px 0 40px}
 .zhead p{justify-self:end}
-.routes{position:relative;margin:0 12px;height:clamp(560px,48vw,700px);border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--line);background:#100E0B;isolation:isolate}
+.routes{position:relative;margin:0 12px;height:clamp(620px,52vw,820px);border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--line);background:#100E0B;isolation:isolate}
 .routes .map{position:absolute;inset:0;width:100%;height:100%;display:block}
 #pins .pin{cursor:pointer}
 #pins .pin .drop{transition:transform 350ms var(--ease-out)}
@@ -557,7 +557,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 .tl li.on i::before{background:var(--gold);border-color:var(--gold);transform:scale(1.15);box-shadow:0 0 12px rgba(217,168,69,.7)}
 .tl b{display:block;font-weight:500;font-size:.92rem}
 .tl span{display:block;font-size:.82rem;color:var(--text-2)}
-.crane{position:absolute;right:-24px;bottom:24px;width:min(430px,36%);z-index:2;pointer-events:none;will-change:transform}
+.crane{position:absolute;right:-20px;bottom:14px;width:min(420px,30%);z-index:4;pointer-events:none;will-change:transform}
 .crane svg{width:100%;height:auto;display:block;overflow:visible}
 .crane .swing{transform-box:view-box;transform-origin:340px 26px;animation:swing 3.8s ease-in-out infinite alternate}
 @keyframes swing{from{transform:rotate(-1.8deg)}to{transform:rotate(1.8deg)}}
@@ -956,7 +956,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
           <pattern id="rib" width="18" height="10" patternUnits="userSpaceOnUse"><rect width="9" height="10" fill="rgba(255,255,255,.035)"/><rect x="9" width="2" height="10" fill="rgba(0,0,0,.35)"/></pattern>
         </defs>
         <g class="swing">
-          <line x1="340" y1="-600" x2="340" y2="20" stroke="#2C2820" stroke-width="5"/>
+          <linearGradient id="cCable" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A352B" stop-opacity="0"/><stop offset="1" stop-color="#3A352B"/></linearGradient><rect x="337.5" y="-130" width="5" height="150" fill="url(#cCable)"/>
           <g stroke="#3A352B" stroke-width="2.2"><line x1="340" y1="30" x2="40" y2="250"/><line x1="340" y1="30" x2="170" y2="205"/><line x1="340" y1="30" x2="600" y2="140"/><line x1="340" y1="30" x2="470" y2="185"/></g>
           <circle cx="340" cy="26" r="10" fill="none" stroke="url(#gGold)" stroke-width="5"/>
           <!-- top -->
