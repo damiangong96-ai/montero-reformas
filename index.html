@@ -768,7 +768,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
     <span class="tag mono rv">Antes y después</span>
     <div class="phead">
       <h2 class="split">Obras reales. <span class="g">Resultados reales.</span></h2>
-      <p class="lead rv">Fotos de nuestras propias obras. Elige un trabajo y arrastra para ver cómo estaba y cómo quedó.</p>
+      <p class="lead rv">Elige un trabajo y arrastra para ver cómo estaba y cómo quedó.</p>
     </div>
     <div class="ptabs rv" id="ptabs" role="tablist" aria-label="Elegir obra"></div>
     <div class="proj rv">
@@ -788,7 +788,7 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
           <div class="row">
             <div><span class="mono">Tipo</span><b id="pType"></b></div>
             <div><span class="mono">Trabajos</span><b id="pWork"></b></div>
-            <div><span class="mono">Fotos</span><b>Reales de obra</b></div>
+            <div><span class="mono">Fotos</span><b id="pFotos">Reales de obra</b></div>
           </div>
           <div class="bot"><span>¿Tienes un proyecto parecido?</span><a href="#presupuesto" class="btn btn-gold"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Cuéntanoslo</a></div>
         </div>
@@ -1590,7 +1590,7 @@ const OBRAS=[
  {k:'local',tab:'Local',type:'Reforma de local',work:'Techo, luz y alicatado',title:'De local en obras a espacio listo para abrir.',d:'Falso techo con iluminación empotrada, alicatado de paredes, instalación ordenada y pintura. El mismo local, irreconocible.'},
  {k:'azotea',tab:'Azotea',type:'Impermeabilización',work:'Limpieza y sellado',title:'Una azotea sin musgo ni filtraciones.',d:'Retiramos el musgo y la suciedad, sellamos juntas y sumidero e impermeabilizamos suelo y petos para que el agua no vuelva a entrar.'},
  {k:'fachada',tab:'Fachada',type:'Rehabilitación',work:'Pintura y recercados',title:'Una fachada que vuelve a lucir.',d:'Preparación del paramento, pintura de fachada, recercado de ventanas y puerta y rejas pintadas. Trabajamos con andamio homologado.'},
- {k:'cocina',tab:'Cocina',type:'Alicatado',work:'Azulejo nuevo',title:'Una cocina con paredes nuevas.',d:'Retirada del azulejo antiguo y alicatado con pieza grande en tono claro, con cortes limpios alrededor de ventana y puerta.'},
+ {k:'cocina',tab:'Cocina',type:'Reforma de cocina',work:'Muebles, encimera y suelo',fotos:'Imagen de ejemplo',title:'Así puede quedar tu cocina.',d:'Muebles nuevos sin tirador, encimera clara, iluminación bajo mueble y suelo porcelánico. Una cocina antigua convertida en un espacio luminoso y fácil de limpiar.'},
 ];
 const GAL=[
  ['cocina-hidraulica','Cocinas','Cocina con azulejo hidráulico y muebles nuevos',''],
@@ -1611,7 +1611,7 @@ const ptabs=document.getElementById('ptabs'), ba=document.getElementById('ba'), 
 const ptxt=document.getElementById('ptxt'), $=id=>document.getElementById(id);
 ptabs.innerHTML=OBRAS.map((o,i)=>`<button class="ptab ${i?'':'on'}" role="tab" aria-selected="${!i}" data-i="${i}"><span class="n">${pad(i+1)}</span>${o.tab}</button>`).join('');
 let cur=-1;
-function fill(i){ const o=OBRAS[i]; $('pTag').textContent=`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; }
+function fill(i){ const o=OBRAS[i]; $('pTag').textContent=o.fotos?`Ejemplo · ${o.tab}`:`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; $('pFotos').textContent=o.fotos||'Reales de obra'; }
 function show(i){
   if(i===cur) return; const first=cur<0; cur=i;
   ptabs.querySelectorAll('.ptab').forEach((t,k)=>{t.classList.toggle('on',k===i); t.setAttribute('aria-selected',k===i);});
