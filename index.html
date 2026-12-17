@@ -577,6 +577,45 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 }
 @media (prefers-reduced-motion:reduce){.crane .swing{animation:none}#pins .pin.on .ring{animation:none}}
 
+
+/* ---------- Antes/después con pestañas + galería ---------- */
+.ptabs{display:flex;gap:8px;flex-wrap:wrap;margin:-24px 0 18px}
+.ptab{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:100px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:.92rem;color:var(--text-2);transition:background-color 220ms ease,color 220ms ease,border-color 220ms ease,transform 160ms var(--ease-out)}
+.ptab:active{transform:scale(.97)}
+.ptab .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:"Geist Mono",monospace;font-size:.72rem;background:var(--card-3);color:var(--text-2);transition:background-color 220ms ease,color 220ms ease}
+.ptab:hover{border-color:var(--line-gold);color:var(--text)}
+.ptab.on{background:rgba(217,168,69,.1);border-color:rgba(217,168,69,.5);color:var(--text)}
+.ptab.on .n{background:var(--gold-grad);color:#140F05}
+.ba img{transition:opacity 260ms ease,filter 260ms ease}
+.ba.swap img{opacity:.15;filter:blur(6px)}
+#ptxt>*:not(.facts){transition:opacity 220ms ease,filter 220ms ease,transform 300ms var(--ease-out)}
+#ptxt.swap>*:not(.facts){opacity:0;filter:blur(4px);transform:translateY(6px)}
+#ptxt h2{margin:18px 0 18px;font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:240px;grid-auto-flow:dense;gap:12px}
+.gi{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);background:var(--card);padding:0;text-align:left;isolation:isolate;transition:transform 200ms var(--ease-out),border-color 300ms ease}
+.gi:active{transform:scale(.985)}
+.gi.tall{grid-row:span 2}
+.gi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 900ms var(--ease-out)}
+.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,7,5,.85));z-index:1}
+.gi span{position:absolute;left:14px;right:14px;bottom:12px;z-index:2;font-size:.9rem;font-weight:500}
+.gi span small{display:block;font-family:"Geist Mono",monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-hi);margin-bottom:3px;font-weight:500}
+.gi .zoom{position:absolute;top:12px;right:12px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(12,10,7,.6);border:1px solid rgba(217,168,69,.35);display:grid;place-items:center;opacity:0;transform:scale(.9);transition:opacity 220ms ease,transform 300ms var(--ease-out)}
+.gi .zoom svg{width:15px;height:15px;color:var(--gold-hi)}
+@media (hover:hover) and (pointer:fine){.gi:hover{border-color:var(--line-gold)}.gi:hover img{transform:scale(1.05)}.gi:hover .zoom{opacity:1;transform:none}}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,5,4,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity 250ms ease}
+.lb.on{opacity:1;pointer-events:auto}
+.lb figure{max-width:min(1200px,92vw);max-height:86vh;display:flex;flex-direction:column;align-items:center;gap:12px;transform:scale(.97);transition:transform 350ms var(--ease-out)}
+.lb.on figure{transform:none}
+.lb img{max-width:100%;max-height:78vh;border-radius:16px;object-fit:contain;transition:opacity 200ms ease}
+.lb figcaption{color:var(--text-2);font-size:.92rem}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;transition:background-color 200ms ease,transform 160ms var(--ease-out)}
+.lb button:hover{background:rgba(217,168,69,.18)}
+.lb button:active{transform:scale(.92)}
+.lb button svg{width:18px;height:18px}
+.lb-x{top:18px;right:18px}.lb-p{left:18px;top:50%;margin-top:-24px}.lb-nx{right:18px;top:50%;margin-top:-24px}
+@media (max-width:1020px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.ptabs{margin-top:-8px}}
+@media (max-width:640px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}.gi span{font-size:.78rem;left:10px;bottom:8px}.lb-p,.lb-nx{top:auto;bottom:24px;margin:0}}
+
 </style>
 </head>
 <body>
@@ -726,24 +765,30 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
 
 <section class="sec" id="proyectos" style="padding-top:0">
   <div class="wrap">
+    <span class="tag mono rv">Antes y después</span>
+    <div class="phead">
+      <h2 class="split">Obras reales. <span class="g">Resultados reales.</span></h2>
+      <p class="lead rv">Fotos de nuestras propias obras. Elige un trabajo y arrastra para ver cómo estaba y cómo quedó.</p>
+    </div>
+    <div class="ptabs rv" id="ptabs" role="tablist" aria-label="Elegir obra"></div>
     <div class="proj rv">
       <div class="ba" id="ba" role="slider" tabindex="0" aria-label="Comparar antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-        <img src="https://images.unsplash.com/photo-1618832515490-e181c4794a45?auto=format&fit=crop&w=1200&q=80" alt="Vivienda durante la obra">
-        <img class="after" id="baAfter" src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=80" alt="Cocina terminada tras la reforma">
+        <img id="baBefore" src="img/obras/edificio-antes.webp" alt="Fachada del edificio antes">
+        <img class="after" id="baAfter" src="img/obras/edificio-despues.webp" alt="Fachada del edificio después">
         <span class="lab l mono">Después</span><span class="lab r mono">Antes</span>
         <div class="handle" id="baHandle"></div>
         <div class="knob" id="baKnob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></div>
         <span class="hint">Arrastra para comparar</span>
       </div>
-      <div class="txt">
-        <span class="tag mono" style="align-self:flex-start">Proyecto destacado · Lora del Río</span>
-        <h2 class="split">Un piso entero, <span class="g">renovado de arriba abajo.</span></h2>
-        <p>Reforma integral de una vivienda en Lora del Río: distribución, albañilería, cocina, baño, suelos, alicatados y pintura. Una sola empresa, un solo interlocutor y un presupuesto cerrado desde el primer día.</p>
+      <div class="txt" id="ptxt">
+        <span class="tag mono" style="align-self:flex-start" id="pTag">Obra 01 · Edificio</span>
+        <h2 id="pTitle">Reforma de local</h2>
+        <p id="pDesc"></p>
         <div class="facts" style="margin-top:28px">
           <div class="row">
-            <div><span class="mono">Tipo</span><b>Reforma integral</b></div>
-            <div><span class="mono">Ubicación</span><b>Lora del Río</b></div>
-            <div><span class="mono">Duración</span><b>3 meses</b></div>
+            <div><span class="mono">Tipo</span><b id="pType"></b></div>
+            <div><span class="mono">Trabajos</span><b id="pWork"></b></div>
+            <div><span class="mono">Fotos</span><b>Reales de obra</b></div>
           </div>
           <div class="bot"><span>¿Tienes un proyecto parecido?</span><a href="#presupuesto" class="btn btn-gold"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Cuéntanoslo</a></div>
         </div>
@@ -751,6 +796,23 @@ footer::before{content:"";position:absolute;left:10%;right:10%;top:-1px;height:1
     </div>
   </div>
 </section>
+
+<section class="sec" id="trabajos" style="padding-top:0">
+  <div class="wrap">
+    <div class="shead">
+      <div><span class="tag mono rv">Trabajos realizados</span><h2 class="split" style="margin-top:18px">Así trabajamos, <span class="g">obra a obra.</span></h2></div>
+      <div class="r rv"><p>Fachadas, azoteas, porches, baños y pintura en altura. Toca una foto para verla en grande.</p></div>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
+  <button class="lb-x" id="lbX" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+  <button class="lb-n lb-p" id="lbP" aria-label="Foto anterior"><svg><use href="#i-left"/></svg></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-n lb-nx" id="lbN" aria-label="Foto siguiente"><svg><use href="#i-arrow"/></svg></button>
+</div>
 
 <section class="dark">
   <div class="glow"></div>
@@ -1289,6 +1351,7 @@ navLinks.forEach(a=>{ const s=document.querySelector(a.getAttribute('href')); s&
 const ba=document.getElementById('ba'), after=document.getElementById('baAfter'), handle=document.getElementById('baHandle'), knob=document.getElementById('baKnob');
 let pct=50, dragging=false;
 function setPct(p){ pct=Math.max(0,Math.min(100,p)); after.style.clipPath=`inset(0 ${100-pct}% 0 0)`; handle.style.left=pct+'%'; knob.style.left=pct+'%'; ba.setAttribute('aria-valuenow',Math.round(pct)); }
+ba.addEventListener('ba:reset',()=>{ ba.classList.remove('used'); setPct(50); });
 const pFrom=e=>{ const r=ba.getBoundingClientRect(); return (e.clientX-r.left)/r.width*100; };
 ba.addEventListener('pointerdown',e=>{ if(dragging) return; dragging=true; ba.setPointerCapture(e.pointerId); ba.classList.add('drag','used'); setPct(pFrom(e)); });
 ba.addEventListener('pointermove',e=>{ if(dragging) setPct(pFrom(e)); });
@@ -1517,6 +1580,68 @@ ribs.innerHTML=rh;
 document.fonts&&document.fonts.ready.then(layoutLabels); layoutLabels();
 mq.addEventListener('change',frame); frame();
 document.getElementById('f-loc')?.addEventListener('input',e=>{ e.target.dataset.user='1'; });
+})();
+</script>
+<script>
+/* ---------- Obras: antes/después con pestañas + galería ---------- */
+(() => {
+const OBRAS=[
+ {k:'edificio',tab:'Edificio',type:'Rehabilitación',work:'Fachada y pintura',title:'Un edificio entero, como recién hecho.',d:'Reparación de desconchones y grietas, pintura de toda la fachada en blanco y franjas en albero. El edificio cambia por completo sin perder su estilo.'},
+ {k:'local',tab:'Local',type:'Reforma de local',work:'Techo, luz y alicatado',title:'De local en obras a espacio listo para abrir.',d:'Falso techo con iluminación empotrada, alicatado de paredes, instalación ordenada y pintura. El mismo local, irreconocible.'},
+ {k:'azotea',tab:'Azotea',type:'Impermeabilización',work:'Limpieza y sellado',title:'Una azotea sin musgo ni filtraciones.',d:'Retiramos el musgo y la suciedad, sellamos juntas y sumidero e impermeabilizamos suelo y petos para que el agua no vuelva a entrar.'},
+ {k:'fachada',tab:'Fachada',type:'Rehabilitación',work:'Pintura y recercados',title:'Una fachada que vuelve a lucir.',d:'Preparación del paramento, pintura de fachada, recercado de ventanas y puerta y rejas pintadas. Trabajamos con andamio homologado.'},
+ {k:'cocina',tab:'Cocina',type:'Alicatado',work:'Azulejo nuevo',title:'Una cocina con paredes nuevas.',d:'Retirada del azulejo antiguo y alicatado con pieza grande en tono claro, con cortes limpios alrededor de ventana y puerta.'},
+];
+const GAL=[
+ ['cocina-hidraulica','Cocinas','Cocina con azulejo hidráulico y muebles nuevos',''],
+ ['impermeabilizacion-equipo','Azoteas','Impermeabilización con nuestro equipo','tall'],
+ ['bano-ducha','Baños','Baño con plato de ducha y mampara',''],
+ ['porche-cerrado','Porches','Cerramiento de porche y escalón alicatado',''],
+ ['cocina-marmol','Cocinas','Cocina con revestimiento efecto mármol','tall'],
+ ['fachada-zocalo','Fachadas','Zócalo de piedra y pintura exterior',''],
+ ['suelo-salon','Suelos','Suelo porcelánico efecto madera',''],
+ ['alicatado-obra','Alicatados','Alicatado de pared en curso',''],
+ ['escalera','Escaleras','Escalera de mármol y zócalo de azulejo','tall'],
+ ['pintura-interior','Pintura','Pintura en altura con andamio',''],
+ ['chalet-chimenea','Fachadas','Chimenea y esquinas en piedra',''],
+ ['azotea-impermeabilizada','Azoteas','Azotea impermeabilizada',''],
+];
+const pad=n=>String(n).padStart(2,'0');
+const ptabs=document.getElementById('ptabs'), ba=document.getElementById('ba'), bB=document.getElementById('baBefore'), bA=document.getElementById('baAfter');
+const ptxt=document.getElementById('ptxt'), $=id=>document.getElementById(id);
+ptabs.innerHTML=OBRAS.map((o,i)=>`<button class="ptab ${i?'':'on'}" role="tab" aria-selected="${!i}" data-i="${i}"><span class="n">${pad(i+1)}</span>${o.tab}</button>`).join('');
+let cur=-1;
+function fill(i){ const o=OBRAS[i]; $('pTag').textContent=`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; }
+function show(i){
+  if(i===cur) return; const first=cur<0; cur=i;
+  ptabs.querySelectorAll('.ptab').forEach((t,k)=>{t.classList.toggle('on',k===i); t.setAttribute('aria-selected',k===i);});
+  const o=OBRAS[i];
+  if(first){ fill(i); return; }
+  ba.classList.add('swap'); ptxt.classList.add('swap');
+  const pa=new Image(), pb=new Image(); pa.src=`img/obras/${o.k}-antes.webp`; pb.src=`img/obras/${o.k}-despues.webp`;
+  const go=()=>{ bB.src=pa.src; bA.src=pb.src; bB.alt=`${o.type}: antes`; bA.alt=`${o.type}: después`; fill(i);
+    ba.dispatchEvent(new CustomEvent('ba:reset')); requestAnimationFrame(()=>{ba.classList.remove('swap'); ptxt.classList.remove('swap');}); };
+  Promise.all([pa,pb].map(im=>im.decode?im.decode().catch(()=>{}):Promise.resolve())).then(()=>setTimeout(go,120));
+}
+ptabs.addEventListener('click',e=>{const b=e.target.closest('.ptab'); if(b) show(+b.dataset.i);});
+ptabs.addEventListener('keydown',e=>{ if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft') return; e.preventDefault(); const n=(cur+(e.key==='ArrowRight'?1:-1)+OBRAS.length)%OBRAS.length; show(n); ptabs.children[n].focus(); });
+show(0);
+
+/* galería + visor */
+const gal=document.getElementById('gal');
+gal.innerHTML=GAL.map(([f,c,t,cls],i)=>`<button class="gi rv ${cls}" style="--d:${(i%3)*70}ms" data-i="${i}" aria-label="Ver foto: ${t}"><img src="img/obras/${f}.webp" alt="${t}" loading="lazy"><span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span><span><small>${c}</small>${t}</span></button>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);} }),{rootMargin:'0px 0px -8% 0px'});
+gal.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const lb=$('lb'), lbImg=$('lbImg'), lbCap=$('lbCap'); let li=0, last=null;
+function lbShow(i){ li=(i+GAL.length)%GAL.length; const [f,c,t]=GAL[li]; lbImg.style.opacity=0; const im=new Image(); im.src=`img/obras/${f}.webp`;
+  (im.decode?im.decode().catch(()=>{}):Promise.resolve()).then(()=>{ lbImg.src=im.src; lbImg.alt=t; lbCap.textContent=`${c} · ${t}`; lbImg.style.opacity=1; }); }
+function lbOpen(i){ last=document.activeElement; lbShow(i); lb.classList.add('on'); lb.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; setTimeout(()=>$('lbX').focus({preventScroll:true}),50); }
+function lbClose(){ lb.classList.remove('on'); lb.setAttribute('aria-hidden','true'); document.body.style.overflow=''; last&&last.focus({preventScroll:true}); }
+gal.addEventListener('click',e=>{const b=e.target.closest('.gi'); if(b) lbOpen(+b.dataset.i);});
+$('lbX').addEventListener('click',lbClose); $('lbP').addEventListener('click',()=>lbShow(li-1)); $('lbN').addEventListener('click',()=>lbShow(li+1));
+lb.addEventListener('click',e=>{ if(e.target===lb) lbClose(); });
+document.addEventListener('keydown',e=>{ if(!lb.classList.contains('on')) return; if(e.key==='Escape') lbClose(); if(e.key==='ArrowLeft') lbShow(li-1); if(e.key==='ArrowRight') lbShow(li+1); });
+let sx=0; lb.addEventListener('pointerdown',e=>{sx=e.clientX;}); lb.addEventListener('pointerup',e=>{ const dx=e.clientX-sx; if(Math.abs(dx)>50) lbShow(li+(dx<0?1:-1)); });
 })();
 </script>
 </body>
