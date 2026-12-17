@@ -1588,7 +1588,7 @@ document.getElementById('f-loc')?.addEventListener('input',e=>{ e.target.dataset
 const OBRAS=[
  {k:'edificio',tab:'Edificio',type:'Rehabilitación',work:'Fachada y pintura',title:'Un edificio entero, como recién hecho.',d:'Reparación de desconchones y grietas, pintura de toda la fachada en blanco y franjas en albero. El edificio cambia por completo sin perder su estilo.'},
  {k:'local',tab:'Local',type:'Reforma de local',work:'Techo, luz y alicatado',title:'De local en obras a espacio listo para abrir.',d:'Falso techo con iluminación empotrada, alicatado de paredes, instalación ordenada y pintura. El mismo local, irreconocible.'},
- {k:'azotea',tab:'Azotea',type:'Impermeabilización',work:'Limpieza y sellado',title:'Una azotea sin musgo ni filtraciones.',d:'Retiramos el musgo y la suciedad, sellamos juntas y sumidero e impermeabilizamos suelo y petos para que el agua no vuelva a entrar.'},
+ {k:'azotea',tab:'Azotea',type:'Impermeabilización',work:'Limpieza, sellado y acabado',fotos:'Recreación de la obra',lab:'Recreación',title:'Una azotea sin manchas ni filtraciones.',d:'Limpieza del solado, sellado de juntas y sumidero e impermeabilización continua de suelo y petos, con los remates pintados en blanco. El agua deja de entrar y la azotea queda como nueva.'},
  {k:'fachada',tab:'Fachada',type:'Rehabilitación de fachada',work:'Revoco, pintura y carpintería',fotos:'Imagen de ejemplo',title:'Así puede quedar tu fachada.',d:'Saneado y revoco de paredes, pintura, zócalo de piedra, ventanas y puerta nuevas e iluminación exterior. La misma casa, con otra cara.'},
  {k:'cocina',tab:'Cocina',type:'Reforma de cocina',work:'Muebles, encimera y suelo',fotos:'Imagen de ejemplo',title:'Así puede quedar tu cocina.',d:'Muebles nuevos sin tirador, encimera clara, iluminación bajo mueble y suelo porcelánico. Una cocina antigua convertida en un espacio luminoso y fácil de limpiar.'},
 ];
@@ -1611,7 +1611,7 @@ const ptabs=document.getElementById('ptabs'), ba=document.getElementById('ba'), 
 const ptxt=document.getElementById('ptxt'), $=id=>document.getElementById(id);
 ptabs.innerHTML=OBRAS.map((o,i)=>`<button class="ptab ${i?'':'on'}" role="tab" aria-selected="${!i}" data-i="${i}"><span class="n">${pad(i+1)}</span>${o.tab}</button>`).join('');
 let cur=-1;
-function fill(i){ const o=OBRAS[i]; $('pTag').textContent=o.fotos?`Ejemplo · ${o.tab}`:`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; $('pFotos').textContent=o.fotos||'Reales de obra'; }
+function fill(i){ const o=OBRAS[i]; $('pTag').textContent=o.fotos?`${o.lab||'Ejemplo'} · ${o.tab}`:`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; $('pFotos').textContent=o.fotos||'Reales de obra'; }
 function show(i){
   if(i===cur) return; const first=cur<0; cur=i;
   ptabs.querySelectorAll('.ptab').forEach((t,k)=>{t.classList.toggle('on',k===i); t.setAttribute('aria-selected',k===i);});
