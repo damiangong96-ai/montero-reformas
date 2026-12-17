@@ -222,6 +222,9 @@ p.lead{color:var(--text-2);font-size:1.06rem;max-width:38ch}
 .ba .lab.l{left:14px}.ba .lab.r{right:14px;background:var(--gold-grad);color:#140F05}
 .ba .hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);padding:6px 12px;border-radius:100px;background:rgba(12,10,7,.75);border:1px solid var(--line-gold);font-size:.8rem;transition:opacity 300ms ease;white-space:nowrap}
 .ba.used .hint{opacity:0}
+.proj.wide{grid-template-columns:1fr}
+.proj.wide .ba{min-height:0;aspect-ratio:var(--ar,2)}
+.proj.wide .txt{padding:18px 22px 10px}
 .proj .txt{padding:30px 22px 14px;display:flex;flex-direction:column}
 .proj .txt h2{margin:18px 0 18px;font-size:clamp(1.9rem,3.6vw,2.8rem)}
 .proj .txt>p{color:var(--text-2)}
@@ -1587,7 +1590,7 @@ document.getElementById('f-loc')?.addEventListener('input',e=>{ e.target.dataset
 (() => {
 const OBRAS=[
  {k:'edificio',tab:'Edificio',type:'Rehabilitación',work:'Fachada y pintura',title:'Un edificio entero, como recién hecho.',d:'Reparación de desconchones y grietas, pintura de toda la fachada en blanco y franjas en albero. El edificio cambia por completo sin perder su estilo.'},
- {k:'local',tab:'Local',type:'Reforma de local',work:'Techo, luz y alicatado',title:'De local en obras a espacio listo para abrir.',d:'Falso techo con iluminación empotrada, alicatado de paredes, instalación ordenada y pintura. El mismo local, irreconocible.'},
+ {k:'local',tab:'Local',type:'Reforma de local',work:'Techo, luz, alicatado y suelo',fotos:'Imagen de ejemplo',title:'Así puede quedar tu local.',d:'Falso techo con iluminación empotrada, paredes saneadas y pintadas, zócalo alicatado, suelo porcelánico nuevo y aseo reformado. Un local listo para abrir.'},
  {k:'azotea',tab:'Azotea',type:'Impermeabilización',work:'Limpieza, sellado y acabado',fotos:'Recreación de la obra',lab:'Recreación',title:'Una azotea sin manchas ni filtraciones.',d:'Limpieza del solado, sellado de juntas y sumidero e impermeabilización continua de suelo y petos, con los remates pintados en blanco. El agua deja de entrar y la azotea queda como nueva.'},
  {k:'fachada',tab:'Fachada',type:'Rehabilitación de fachada',work:'Revoco, pintura y carpintería',fotos:'Imagen de ejemplo',title:'Así puede quedar tu fachada.',d:'Saneado y revoco de paredes, pintura, zócalo de piedra, ventanas y puerta nuevas e iluminación exterior. La misma casa, con otra cara.'},
  {k:'cocina',tab:'Cocina',type:'Reforma de cocina',work:'Muebles, encimera y suelo',fotos:'Imagen de ejemplo',title:'Así puede quedar tu cocina.',d:'Muebles nuevos sin tirador, encimera clara, iluminación bajo mueble y suelo porcelánico. Una cocina antigua convertida en un espacio luminoso y fácil de limpiar.'},
@@ -1611,7 +1614,7 @@ const ptabs=document.getElementById('ptabs'), ba=document.getElementById('ba'), 
 const ptxt=document.getElementById('ptxt'), $=id=>document.getElementById(id);
 ptabs.innerHTML=OBRAS.map((o,i)=>`<button class="ptab ${i?'':'on'}" role="tab" aria-selected="${!i}" data-i="${i}"><span class="n">${pad(i+1)}</span>${o.tab}</button>`).join('');
 let cur=-1;
-function fill(i){ const o=OBRAS[i]; $('pTag').textContent=o.fotos?`${o.lab||'Ejemplo'} · ${o.tab}`:`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; $('pFotos').textContent=o.fotos||'Reales de obra'; }
+function fill(i){ const o=OBRAS[i]; $('pTag').textContent=o.fotos?`${o.lab||'Ejemplo'} · ${o.tab}`:`Obra ${pad(i+1)} · ${o.tab}`; $('pTitle').textContent=o.title; $('pDesc').textContent=o.d; $('pType').textContent=o.type; $('pWork').textContent=o.work; $('pFotos').textContent=o.fotos||'Reales de obra'; const pj=ba.closest('.proj'), pi=new Image(); pi.onload=()=>{ const r=pi.naturalWidth/pi.naturalHeight, wd=r>1.6; pj.classList.toggle('wide',wd); ba.style.setProperty('--ar', innerWidth<900?Math.min(r,1.5):r); }; pi.src=`img/obras/${o.k}-despues.webp`; }
 function show(i){
   if(i===cur) return; const first=cur<0; cur=i;
   ptabs.querySelectorAll('.ptab').forEach((t,k)=>{t.classList.toggle('on',k===i); t.setAttribute('aria-selected',k===i);});
